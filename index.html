@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diario di bordo del camper</title>
+<style>
+:root{--bg:#eef2f3;--card:#fff;--ink:#1b2a33;--mute:#5d6f78;--line:#d3dde1;--pet:#1f4e5f;--sun:#e0a82e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:var(--pet);color:#fff;padding:28px 16px 20px;border-bottom:6px solid var(--sun)}
+.w{max-width:900px;margin:0 auto}
+h1{font:700 clamp(1.7rem,5vw,2.4rem)/1.1 Georgia,"Times New Roman",serif;margin:0 0 6px}
+header p{margin:0;opacity:.85}
+.stats{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:14px;font-size:.95rem}
+.stats b{font:700 1.25rem Georgia,serif;margin-right:4px}
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);padding:12px 16px;border-bottom:1px solid var(--line)}
+.bar .w{display:grid;gap:8px;grid-template-columns:repeat(3,1fr)}
+#q{grid-column:1/-1;font-size:1rem;padding:11px 14px;border:2px solid var(--pet);border-radius:8px;width:100%}
+select,button{font:inherit;padding:8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink)}
+.tabs{grid-column:1/-1;display:flex;gap:6px;flex-wrap:wrap}
+.tabs button{cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--pet);color:#fff;border-color:var(--pet)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+main{padding:8px 16px 48px}
+h2{font:700 1.25rem Georgia,serif;color:var(--pet);margin:26px 0 8px;text-transform:capitalize;border-bottom:2px solid var(--line)}
+.r{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--pet);border-radius:8px;padding:10px 14px;margin:8px 0}
+.r.fr{border-left-color:var(--sun)}
+.d{color:var(--mute);font-size:.88rem}
+.l{font-weight:700;font-size:1.05rem}
+.t{display:inline-block;background:#e3edf0;color:var(--pet);border-radius:99px;padding:1px 10px;font-size:.82rem;margin:2px 4px 2px 0}
+.n{margin:2px 0 0}
+a{color:var(--pet)}a.t{text-decoration:none}
+.v{margin:2px 0 0;color:var(--mute);font-size:.9rem}
+#cnt,.empty{color:var(--mute);margin:14px 0 0}
+@media(max-width:560px){.bar .w{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<h1>Diario di bordo del camper</h1>
+<p>Tappe, soste e ricordi dei nostri viaggi</p>
+<div class="stats" id="stats"></div>
+</div></header>
+<div class="bar"><div class="w">
+<input id="q" type="search" placeholder="Cerca località, area, campeggio, luogo, mese (es. «agosto 2026»)" aria-label="Cerca">
+<select id="naz" aria-label="Nazione"></select>
+<select id="anno" aria-label="Anno"></select>
+<select id="tipo" aria-label="Tipo di sosta">
+<option value="">Ogni sosta</option><option value="area camper">Aree camper</option>
+<option value="campeggio">Campeggi</option><option value="agriturismo">Agriturismi</option>
+</select>
+<div class="tabs" role="group" aria-label="Vista">
+<button data-v="cron" aria-pressed="true">Cronologia</button>
+<button data-v="loc" aria-pressed="false">Località A-Z</button>
+<button data-v="aree" aria-pressed="false">Aree e campeggi</button>
+</div>
+</div></div>
+<main class="w"><div id="cnt"></div><div id="out"></div></main>
+<script src="data.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const norm=s=>String(s).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const dt=iso=>new Date(iso+"T12:00:00");
+const fmt=iso=>dt(iso).toLocaleDateString("it-IT",{day:"numeric",month:"short",year:"numeric"});
+const mese=iso=>dt(iso).toLocaleDateString("it-IT",{month:"long",year:"numeric"});
+const range=x=>x.arrivo===x.partenza?fmt(x.arrivo):fmt(x.arrivo)+" – "+fmt(x.partenza);
+const notti=x=>Math.round((dt(x.partenza)-dt(x.arrivo))/864e5);
+VIAGGI.forEach(x=>{x.h=norm([x.localita,x.area,x.ristorante,x.note,x.nazione,x.tipo,mese(x.arrivo),mese(x.partenza)].join(" "))});
+let vista="cron";
+
+function fill(){
+  const nz=[...new Set(VIAGGI.map(x=>x.nazione))].sort();
+  $("naz").innerHTML='<option value="">Ogni nazione</option>'+nz.map(n=>`<option>${esc(n)}</option>`).join("");
+  const an=[...new Set(VIAGGI.map(x=>x.arrivo.slice(0,4)))].sort();
+  $("anno").innerHTML='<option value="">Ogni anno</option>'+an.map(n=>`<option>${n}</option>`).join("");
+  const loc=new Set(VIAGGI.map(x=>x.localita)),aree=new Set(VIAGGI.filter(x=>x.area).map(x=>x.area));
+  const nt=VIAGGI.reduce((s,x)=>s+notti(x),0);
+  $("stats").innerHTML=`<span><b>${VIAGGI.length}</b>tappe</span><span><b>${loc.size}</b>località</span><span><b>${aree.size}</b>aree e campeggi</span><span><b>${nz.length}</b>nazioni</span>`;
+}
+function filtra(){
+  const q=norm($("q").value).split(/\s+/).filter(Boolean),n=$("naz").value,a=$("anno").value,t=$("tipo").value;
+  return VIAGGI.filter(x=>q.every(w=>x.h.includes(w))&&(!n||x.nazione===n)&&(!a||x.arrivo.startsWith(a)||x.partenza.startsWith(a))&&(!t||x.tipo===t));
+}
+const A=(u,t,c="")=>u?`<a${c?` class="${c}"`:""} href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t);
+function riga(x){
+  const nn=notti(x);
+  return `<div class="r${x.nazione!=="Italia"?" fr":""}"><div class="d">${range(x)}${nn>0?` · ${nn} nott${nn>1?"i":"e"}`:""}${x.nazione!=="Italia"?" · "+esc(x.nazione):""}</div>`+
+  `<div class="l">${A(x.mappa_loc,x.localita)}</div>`+
+  (x.area?`<span class="t">${A(x.mappa_area,x.area,"t")}</span>`:"")+(x.tipo?`<span class="t">${esc(x.tipo)}</span>`:"")+
+  (x.note?`<p class="n">${esc(x.note)}${x.mappa_luogo?" ("+A(x.mappa_luogo,"mappa")+")":""}</p>`:(x.mappa_luogo?`<p class="n">${A(x.mappa_luogo,"Mappa del luogo")}</p>`:""))+
+  (x.ristorante?`<p class="n">Ristorante: ${A(x.mappa_rist,x.ristorante)}</p>`:"")+
+  [x.album&&A(x.album,"Foto e video"),x.link&&A(x.link,"Altro link")].filter(Boolean).join(" · ")+`</div>`;
+}
+function gruppi(items,key){const m=new Map();items.forEach(x=>{const k=key(x);if(!m.has(k))m.set(k,[]);m.get(k).push(x)});return m}
+function disegna(){
+  const r=filtra();let h="";
+  $("cnt").textContent=r.length+(r.length===1?" tappa trovata":" tappe trovate");
+  if(!r.length)h='<p class="empty">Nessun risultato. Prova con meno parole o togli un filtro.</p>';
+  else if(vista==="cron"){
+    gruppi(r,x=>mese(x.arrivo)).forEach((v,k)=>{h+=`<h2>${esc(k)}</h2>`+v.map(x=>riga(x)).join("")});
+  }else if(vista==="loc"){
+    const g=gruppi(r,x=>x.localita),ks=[...g.keys()].sort((a,b)=>a.localeCompare(b,"it"));let L="";
+    ks.forEach(k=>{const c=norm(k)[0].toUpperCase();if(c!==L){L=c;h+=`<h2>${c}</h2>`}
+      const v=g.get(k);h+=`<div class="r"><div class="l">${A(v.find(x=>x.mappa_loc)?.mappa_loc,k)}</div><div class="v">${v.length>1?v.length+" visite: ":""}${v.map(x=>fmt(x.arrivo)).join(" · ")}</div>`+
+      v.filter(x=>x.area||x.note).map(x=>`<p class="n">${x.area?`<span class="t">${esc(x.area)}</span>`:""}${esc(x.note)}</p>`).join("")+`</div>`});
+  }else{
+    const g=gruppi(r.filter(x=>x.area),x=>x.area.trim()),ks=[...g.keys()].sort((a,b)=>a.localeCompare(b,"it"));
+    ks.forEach(k=>{const v=g.get(k);h+=`<div class="r"><div class="l">${A(v.find(x=>x.mappa_area)?.mappa_area,k)}</div><span class="t">${esc(v[0].tipo)}</span><span class="d">${esc(v[0].localita)}</span><div class="v">${v.length} sosta${v.length>1?" · ":" · "}${v.map(x=>fmt(x.arrivo)).join(" · ")}</div></div>`});
+    if(!ks.length)h='<p class="empty">Nessuna area o campeggio con questi filtri.</p>';
+  }
+  $("out").innerHTML=h;
+}
+document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{
+  vista=b.dataset.v;document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-pressed",x===b));disegna()});
+["q","naz","anno","tipo"].forEach(i=>$(i).addEventListener("input",disegna));
+fill();disegna();
+</script>
+</body>
+</html>
