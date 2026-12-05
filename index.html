@@ -84,14 +84,16 @@ function filtra(){
   return VIAGGI.filter(x=>q.every(w=>x.h.includes(w))&&(!n||x.nazione===n)&&(!a||x.arrivo.startsWith(a)||x.partenza.startsWith(a))&&(!t||x.tipo===t));
 }
 const A=(u,t,c="")=>u?`<a${c?` class="${c}"`:""} href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t);
+function det(x){
+  return (x.area?`<span class="t">${A(x.mappa_area,x.area,"t")}</span>`:"")+(x.tipo?`<span class="t">${esc(x.tipo)}</span>`:"")+
+  (x.note?`<p class="n">${esc(x.note)}${x.mappa_luogo?" ("+A(x.mappa_luogo,"mappa")+")":""}</p>`:(x.mappa_luogo?`<p class="n">${A(x.mappa_luogo,"Mappa del luogo")}</p>`:""))+
+  (x.ristorante?`<p class="n">Ristorante: ${A(x.mappa_rist,x.ristorante)}</p>`:"")+
+  ([x.album&&A(x.album,"Foto e video"),x.link&&A(x.link,"Altro link")].filter(Boolean).join(" · "));
+}
 function riga(x){
   const nn=notti(x);
   return `<div class="r${x.nazione!=="Italia"?" fr":""}"><div class="d">${range(x)}${nn>0?` · ${nn} nott${nn>1?"i":"e"}`:""}${x.nazione!=="Italia"?" · "+esc(x.nazione):""}</div>`+
-  `<div class="l">${A(x.mappa_loc,x.localita)}</div>`+
-  (x.area?`<span class="t">${A(x.mappa_area,x.area,"t")}</span>`:"")+(x.tipo?`<span class="t">${esc(x.tipo)}</span>`:"")+
-  (x.note?`<p class="n">${esc(x.note)}${x.mappa_luogo?" ("+A(x.mappa_luogo,"mappa")+")":""}</p>`:(x.mappa_luogo?`<p class="n">${A(x.mappa_luogo,"Mappa del luogo")}</p>`:""))+
-  (x.ristorante?`<p class="n">Ristorante: ${A(x.mappa_rist,x.ristorante)}</p>`:"")+
-  [x.album&&A(x.album,"Foto e video"),x.link&&A(x.link,"Altro link")].filter(Boolean).join(" · ")+`</div>`;
+  `<div class="l">${A(x.mappa_loc,x.localita)}</div>`+det(x)+`</div>`;
 }
 function gruppi(items,key){const m=new Map();items.forEach(x=>{const k=key(x);if(!m.has(k))m.set(k,[]);m.get(k).push(x)});return m}
 function disegna(){
@@ -103,8 +105,8 @@ function disegna(){
   }else if(vista==="loc"){
     const g=gruppi(r,x=>x.localita),ks=[...g.keys()].sort((a,b)=>a.localeCompare(b,"it"));let L="";
     ks.forEach(k=>{const c=norm(k)[0].toUpperCase();if(c!==L){L=c;h+=`<h2>${c}</h2>`}
-      const v=g.get(k);h+=`<div class="r"><div class="l">${A(v.find(x=>x.mappa_loc)?.mappa_loc,k)}</div><div class="v">${v.length>1?v.length+" visite: ":""}${v.map(x=>fmt(x.arrivo)).join(" · ")}</div>`+
-      v.filter(x=>x.area||x.note).map(x=>`<p class="n">${x.area?`<span class="t">${esc(x.area)}</span>`:""}${esc(x.note)}</p>`).join("")+`</div>`});
+      const v=g.get(k);h+=`<div class="r"><div class="l">${A(v.find(x=>x.mappa_loc)?.mappa_loc,k)}</div>`+
+      v.map(x=>`<div class="v" style="margin-top:8px">${range(x)}</div>${det(x)}`).join("")+`</div>`;});
   }else{
     const g=gruppi(r.filter(x=>x.area),x=>x.area.trim()),ks=[...g.keys()].sort((a,b)=>a.localeCompare(b,"it"));
     ks.forEach(k=>{const v=g.get(k);h+=`<div class="r"><div class="l">${A(v.find(x=>x.mappa_area)?.mappa_area,k)}</div><span class="t">${esc(v[0].tipo)}</span><span class="d">${esc(v[0].localita)}</span><div class="v">${v.length} sosta${v.length>1?" · ":" · "}${v.map(x=>fmt(x.arrivo)).join(" · ")}</div></div>`});
