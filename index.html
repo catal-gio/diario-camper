@@ -4,6 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Diario di bordo del camper</title>
+<meta name="description" content="Tappe, soste e ricordi dei nostri viaggi in camper">
+<link rel="icon" href="logo.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Diario di bordo del camper">
+<meta property="og:description" content="Tappe, soste e ricordi dei nostri viaggi in camper">
+<meta property="og:url" content="https://catal-gio.github.io/diario-camper/">
+<meta property="og:image" content="https://catal-gio.github.io/diario-camper/anteprima.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <style>
 :root{--bg:#eef2f3;--card:#fff;--ink:#1b2a33;--mute:#5d6f78;--line:#d3dde1;--pet:#1f4e5f;--sun:#e0a82e}
 *{box-sizing:border-box}
@@ -12,6 +21,7 @@ header{background:var(--pet);color:#fff;padding:28px 16px 20px;border-bottom:6px
 .w{max-width:900px;margin:0 auto}
 h1{font:700 clamp(1.7rem,5vw,2.4rem)/1.1 Georgia,"Times New Roman",serif;margin:0 0 6px}
 header p{margin:0;opacity:.85}
+.tit{display:flex;align-items:center;gap:14px}.tit img{flex:none;width:84px;height:84px;background:#fff;border-radius:14px}
 .stats{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:14px;font-size:.95rem}
 .stats b{font:700 1.25rem Georgia,serif;margin-right:4px}
 .bar{position:sticky;top:0;z-index:2;background:var(--bg);padding:12px 16px;border-bottom:1px solid var(--line)}
@@ -38,8 +48,10 @@ a{color:var(--pet)}a.t{text-decoration:none}
 </head>
 <body>
 <header><div class="w">
+<div class="tit"><img src="logo.png" alt="Pensionato Camperista" width="84" height="84"><div>
 <h1>Diario di bordo del camper</h1>
 <p>Tappe, soste e ricordi dei nostri viaggi</p>
+</div></div>
 <div class="stats" id="stats"></div>
 </div></header>
 <div class="bar"><div class="w">
@@ -56,7 +68,7 @@ a{color:var(--pet)}a.t{text-decoration:none}
 <button data-v="aree" aria-pressed="false">Aree e campeggi</button>
 </div>
 </div></div>
-<main class="w"><div id="cnt"></div><div id="out"></div></main>
+<main class="w"><div id="cnt"></div><div id="out"></div></main><footer class="w d" id="agg" style="padding:0 16px 24px"></footer>
 <script src="data.js"></script>
 <script>
 const $=id=>document.getElementById(id);
@@ -67,7 +79,7 @@ const fmt=iso=>dt(iso).toLocaleDateString("it-IT",{day:"numeric",month:"short",y
 const mese=iso=>dt(iso).toLocaleDateString("it-IT",{month:"long",year:"numeric"});
 const range=x=>x.arrivo===x.partenza?fmt(x.arrivo):fmt(x.arrivo)+" – "+fmt(x.partenza);
 const notti=x=>Math.round((dt(x.partenza)-dt(x.arrivo))/864e5);
-VIAGGI.forEach(x=>{x.h=norm([x.localita,x.area,x.ristorante,x.note,x.nazione,x.tipo,mese(x.arrivo),mese(x.partenza)].join(" "))});
+VIAGGI.forEach(x=>{x.h=norm([x.localita,x.area,x.ristorante,x.note,Object.values(x.extra||{}).join(' '),x.nazione,x.tipo,mese(x.arrivo),mese(x.partenza)].join(" "))});
 let vista="cron";
 
 function fill(){
@@ -85,7 +97,7 @@ function filtra(){
 }
 const A=(u,t,c="")=>u?`<a${c?` class="${c}"`:""} href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t);
 function det(x){
-  return (x.area?`<span class="t">${A(x.mappa_area,x.area,"t")}</span>`:"")+(x.tipo?`<span class="t">${esc(x.tipo)}</span>`:"")+
+  return Object.values(x.extra||{}).map(v=>`<span class="t">${esc(v)}</span>`).join("")+(x.area?`<span class="t">${A(x.mappa_area,x.area,"t")}</span>`:"")+(x.tipo?`<span class="t">${esc(x.tipo)}</span>`:"")+
   (x.note?`<p class="n">${esc(x.note)}${x.mappa_luogo?" ("+A(x.mappa_luogo,"mappa")+")":""}</p>`:(x.mappa_luogo?`<p class="n">${A(x.mappa_luogo,"Mappa del luogo")}</p>`:""))+
   (x.ristorante?`<p class="n">Ristorante: ${A(x.mappa_rist,x.ristorante)}</p>`:"")+
   ([x.album&&A(x.album,"Foto e video"),x.link&&A(x.link,"Altro link")].filter(Boolean).join(" · "));
@@ -117,7 +129,7 @@ function disegna(){
 document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{
   vista=b.dataset.v;document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-pressed",x===b));disegna()});
 ["q","naz","anno","tipo"].forEach(i=>$(i).addEventListener("input",disegna));
-fill();disegna();
+fill();disegna();$("agg").textContent="Ultimo aggiornamento dei dati: "+(typeof AGGIORNATO!=="undefined"?AGGIORNATO:"non disponibile");
 </script>
 </body>
 </html>

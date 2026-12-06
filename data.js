@@ -1,5 +1,7 @@
 const VIAGGI = [
  {
+  "arrivo": "2025-09-20",
+  "partenza": "2025-09-20",
   "nazione": "Italia",
   "localita": "Montà -Cuneo",
   "area": "",
@@ -11,13 +13,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "https://photos.app.goo.gl/qo6dVvypQH7sdXV8A",
   "link": "",
-  "arrivo": "2025-09-20",
-  "partenza": "2025-09-20",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2025-09-20",
+  "partenza": "2025-09-20",
   "nazione": "Italia",
   "localita": "Neive - Cuneo",
   "area": "",
@@ -29,13 +32,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2025-09-20",
-  "partenza": "2025-09-20",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2025-09-20",
+  "partenza": "2025-09-20",
   "nazione": "Italia",
   "localita": "Barbaresco - Cuneo",
   "area": "",
@@ -47,13 +51,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2025-09-20",
-  "partenza": "2025-09-20",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2025-09-20",
+  "partenza": "2025-09-20",
   "nazione": "Italia",
   "localita": "Farigliano - Cuneo",
   "area": "Agriturismo Pianbosco",
@@ -65,13 +70,14 @@ const VIAGGI = [
   "mappa_luogo": "https://maps.app.goo.gl/rfiKxpN18tGDKUyo8",
   "album": "https://photos.app.goo.gl/xdbiBbxEEa5RNxbw9",
   "link": "",
-  "arrivo": "2025-09-20",
-  "partenza": "2025-09-20",
-  "tipo": "agriturismo",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "agriturismo",
+  "extra": {}
  },
  {
+  "arrivo": "2025-09-21",
+  "partenza": "2025-09-21",
   "nazione": "Italia",
   "localita": "La Morra",
   "area": "",
@@ -83,13 +89,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2025-09-21",
-  "partenza": "2025-09-21",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2025-09-21",
+  "partenza": "2025-09-21",
   "nazione": "Italia",
   "localita": "Cherasco",
   "area": "Area camper Cherasco",
@@ -101,13 +108,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2025-09-21",
-  "partenza": "2025-09-21",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2025-10-04",
+  "partenza": "2025-10-04",
   "nazione": "Italia",
   "localita": "Paesana",
   "area": "Un Po di sosta",
@@ -119,13 +127,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "https://photos.app.goo.gl/SfNxL9BMTBCLzQ9D9",
   "link": "",
-  "arrivo": "2025-10-04",
-  "partenza": "2025-10-04",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2025-10-05",
+  "partenza": "2025-10-05",
   "nazione": "Italia",
   "localita": "Pian della Regina",
   "area": "",
@@ -137,13 +146,14 @@ const VIAGGI = [
   "mappa_luogo": "https://maps.app.goo.gl/RFjE8yknzFjaycSH7",
   "album": "https://photos.app.goo.gl/ivzmac2xLAjvuif29",
   "link": "",
-  "arrivo": "2025-10-05",
-  "partenza": "2025-10-05",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2025-10-17",
+  "partenza": "2025-10-19",
   "nazione": "Italia",
   "localita": "Oasi Zegna - Trivero Biella",
   "area": "Piazzale 2",
@@ -155,13 +165,14 @@ const VIAGGI = [
   "mappa_luogo": "https://maps.app.goo.gl/hQsJZo6Xp6g9DQNF8",
   "album": "https://photos.app.goo.gl/Le9XcPKr2xQpNr1i7",
   "link": "",
-  "arrivo": "2025-10-17",
-  "partenza": "2025-10-19",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2025-11-07",
+  "partenza": "2025-11-09",
   "nazione": "Italia",
   "localita": "Parco del Burcina -Pollone Biella",
   "area": "Area camper del Burcina",
@@ -173,13 +184,14 @@ const VIAGGI = [
   "mappa_luogo": "https://maps.app.goo.gl/r8qdY6ge9Gtx2NHB7",
   "album": "https://photos.app.goo.gl/TfJjEDNH6gpKCozZA",
   "link": "",
-  "arrivo": "2025-11-07",
-  "partenza": "2025-11-09",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2025-11-28",
+  "partenza": "2025-11-30",
   "nazione": "Italia",
   "localita": "Diano Marina - Imperia",
   "area": "Area Camping Oasi",
@@ -191,13 +203,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "https://photos.app.goo.gl/ofHd727VcAuvza178",
   "link": "",
-  "arrivo": "2025-11-28",
-  "partenza": "2025-11-30",
-  "tipo": "campeggio",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "campeggio",
+  "extra": {}
  },
  {
+  "arrivo": "2025-12-26",
+  "partenza": "2025-12-26",
   "nazione": "Italia",
   "localita": "Lido di Camaiore",
   "area": "Area Parkamaiore",
@@ -209,13 +222,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2025-12-26",
-  "partenza": "2025-12-26",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2025-12-27",
+  "partenza": "2025-12-27",
   "nazione": "Italia",
   "localita": "Oasi LIPU Massaciuccoli",
   "area": "",
@@ -227,13 +241,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2025-12-27",
-  "partenza": "2025-12-27",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2025-12-27",
+  "partenza": "2025-12-27",
   "nazione": "Italia",
   "localita": "Baratti",
   "area": "Il Podere Etrusco",
@@ -245,13 +260,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2025-12-27",
-  "partenza": "2025-12-27",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2025-12-28",
+  "partenza": "2025-12-28",
   "nazione": "Italia",
   "localita": "Sordevolo",
   "area": "",
@@ -263,13 +279,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2025-12-28",
-  "partenza": "2025-12-28",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2025-12-28",
+  "partenza": "2025-12-28",
   "nazione": "Italia",
   "localita": "Parco Geotermico Biancane",
   "area": "",
@@ -281,13 +298,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2025-12-28",
-  "partenza": "2025-12-28",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2025-12-28",
+  "partenza": "2025-12-28",
   "nazione": "Italia",
   "localita": "Baratti",
   "area": "Il Podere Etrusco",
@@ -299,13 +317,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2025-12-28",
-  "partenza": "2025-12-28",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2025-12-29",
+  "partenza": "2025-12-29",
   "nazione": "Italia",
   "localita": "Monteriggioni",
   "area": "Area camper Monteriggioni",
@@ -317,13 +336,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2025-12-29",
-  "partenza": "2025-12-29",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2025-12-29",
+  "partenza": "2025-12-30",
   "nazione": "Italia",
   "localita": "Certaldo",
   "area": "Agricamping Poggio ai Pini",
@@ -335,13 +355,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2025-12-29",
-  "partenza": "2025-12-30",
-  "tipo": "campeggio",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "campeggio",
+  "extra": {}
  },
  {
+  "arrivo": "2025-12-31",
+  "partenza": "2026-01-01",
   "nazione": "Italia",
   "localita": "Casola",
   "area": "",
@@ -353,13 +374,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2025-12-31",
-  "partenza": "2026-01-01",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2026-02-15",
+  "partenza": "2026-02-15",
   "nazione": "Italia",
   "localita": "Imperia",
   "area": "Camping Wijustok",
@@ -371,13 +393,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-02-15",
-  "partenza": "2026-02-15",
-  "tipo": "campeggio",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "campeggio",
+  "extra": {}
  },
  {
+  "arrivo": "2026-02-16",
+  "partenza": "2026-02-16",
   "nazione": "Italia",
   "localita": "Taggia",
   "area": "",
@@ -389,13 +412,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-02-16",
-  "partenza": "2026-02-16",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2026-02-16",
+  "partenza": "2026-02-16",
   "nazione": "Italia",
   "localita": "Perinaldo",
   "area": "",
@@ -407,13 +431,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-02-16",
-  "partenza": "2026-02-16",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2026-02-16",
+  "partenza": "2026-02-16",
   "nazione": "Italia",
   "localita": "Dolceacqua",
   "area": "",
@@ -425,13 +450,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-02-16",
-  "partenza": "2026-02-16",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2026-02-16",
+  "partenza": "2026-02-16",
   "nazione": "Italia",
   "localita": "Latte",
   "area": "Camping Por la Mar",
@@ -443,13 +469,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-02-16",
-  "partenza": "2026-02-16",
-  "tipo": "campeggio",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "campeggio",
+  "extra": {}
  },
  {
+  "arrivo": "2026-02-17",
+  "partenza": "2026-02-17",
   "nazione": "Italia",
   "localita": "Laigueglia",
   "area": "",
@@ -461,13 +488,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-02-17",
-  "partenza": "2026-02-17",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2026-02-17",
+  "partenza": "2026-02-17",
   "nazione": "Italia",
   "localita": "Pieve di Teco",
   "area": "",
@@ -479,13 +507,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-02-17",
-  "partenza": "2026-02-17",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2026-03-22",
+  "partenza": "2026-03-22",
   "nazione": "Italia",
   "localita": "Rivalta di Trebbia",
   "area": "",
@@ -497,13 +526,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-03-22",
-  "partenza": "2026-03-22",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2026-03-22",
+  "partenza": "2026-03-22",
   "nazione": "Italia",
   "localita": "Bobbio",
   "area": "Area camper comunale",
@@ -515,13 +545,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-03-22",
-  "partenza": "2026-03-22",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2026-03-23",
+  "partenza": "2026-03-23",
   "nazione": "Italia",
   "localita": "Grazzano Visconti",
   "area": "Parcheggio Sud",
@@ -533,13 +564,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-03-23",
-  "partenza": "2026-03-23",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2026-03-23",
+  "partenza": "2026-03-23",
   "nazione": "Italia",
   "localita": "Castell'Arquato",
   "area": "",
@@ -551,13 +583,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-03-23",
-  "partenza": "2026-03-23",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2026-03-23",
+  "partenza": "2026-03-23",
   "nazione": "Italia",
   "localita": "Fontanellato",
   "area": "Area camper Fontanellato",
@@ -569,13 +602,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-03-23",
-  "partenza": "2026-03-23",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2026-03-23",
+  "partenza": "2026-03-23",
   "nazione": "Italia",
   "localita": "Castell'Alfero",
   "area": "Val di Treu",
@@ -587,13 +621,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "https://maps.app.goo.gl/9A2dgnnANXPxaYrGA",
-  "arrivo": "2026-03-23",
-  "partenza": "2026-03-23",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2026-04-10",
+  "partenza": "2026-04-10",
   "nazione": "Italia",
   "localita": "Valeggio sul Mincio",
   "area": "Area camper Virgilio",
@@ -605,13 +640,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-04-10",
-  "partenza": "2026-04-10",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2026-04-10",
+  "partenza": "2026-04-10",
   "nazione": "Italia",
   "localita": "Borghetto sul Mincio",
   "area": "",
@@ -623,13 +659,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-04-10",
-  "partenza": "2026-04-10",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2026-04-11",
+  "partenza": "2026-04-11",
   "nazione": "Italia",
   "localita": "Valeggio sul Mincio",
   "area": "",
@@ -641,13 +678,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-04-11",
-  "partenza": "2026-04-11",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2026-04-11",
+  "partenza": "2026-04-11",
   "nazione": "Italia",
   "localita": "Grazie di Curtatone",
   "area": "Area camper del Curtatone",
@@ -659,13 +697,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-04-11",
-  "partenza": "2026-04-11",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2026-04-12",
+  "partenza": "2026-04-12",
   "nazione": "Italia",
   "localita": "Grazie di Curtatone",
   "area": "",
@@ -677,13 +716,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-04-12",
-  "partenza": "2026-04-12",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2026-04-18",
+  "partenza": "2026-04-19",
   "nazione": "Italia",
   "localita": "Varisella",
   "area": "Area camper Varisella",
@@ -695,13 +735,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-04-18",
-  "partenza": "2026-04-19",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2026-05-01",
+  "partenza": "2026-05-03",
   "nazione": "Italia",
   "localita": "Castell'Alfero",
   "area": "Val di Treu",
@@ -713,13 +754,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-05-01",
-  "partenza": "2026-05-03",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2026-05-16",
+  "partenza": "2026-05-16",
   "nazione": "Italia",
   "localita": "Bossolasco",
   "area": "",
@@ -731,13 +773,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-05-16",
-  "partenza": "2026-05-16",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2026-05-16",
+  "partenza": "2026-05-16",
   "nazione": "Italia",
   "localita": "Rocca de Baldi",
   "area": "Area camper l'Airone",
@@ -749,13 +792,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-05-16",
-  "partenza": "2026-05-16",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2026-05-17",
+  "partenza": "2026-05-17",
   "nazione": "Italia",
   "localita": "Cuneo",
   "area": "Area camper Parco Fluviale",
@@ -767,13 +811,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-05-17",
-  "partenza": "2026-05-17",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2026-05-18",
+  "partenza": "2026-05-18",
   "nazione": "Italia",
   "localita": "Savigliano",
   "area": "",
@@ -785,13 +830,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-05-18",
-  "partenza": "2026-05-18",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2026-05-30",
+  "partenza": "2026-06-03",
   "nazione": "Italia",
   "localita": "Ormea",
   "area": "Area camper Pollicino",
@@ -803,13 +849,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-05-30",
-  "partenza": "2026-06-03",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2026-06-21",
+  "partenza": "2026-06-28",
   "nazione": "Italia",
   "localita": "Formazza",
   "area": "Area camper Punta Sabbioni",
@@ -821,13 +868,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-06-21",
-  "partenza": "2026-06-28",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2026-07-07",
+  "partenza": "2026-07-07",
   "nazione": "Italia",
   "localita": "Monzambano",
   "area": "Area camper Monzanbano",
@@ -839,13 +887,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-07-07",
-  "partenza": "2026-07-07",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2026-07-07",
+  "partenza": "2026-07-07",
   "nazione": "Italia",
   "localita": "Lago di Barcis",
   "area": "Area camper Lago di Barcis",
@@ -857,13 +906,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-07-07",
-  "partenza": "2026-07-07",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2026-07-08",
+  "partenza": "2026-07-08",
   "nazione": "Italia",
   "localita": "Lago di Barcis",
   "area": "",
@@ -875,13 +925,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-07-08",
-  "partenza": "2026-07-08",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2026-07-09",
+  "partenza": "2026-07-09",
   "nazione": "Italia",
   "localita": "Cimolais",
   "area": "Campeggio Bresin",
@@ -893,13 +944,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-07-09",
-  "partenza": "2026-07-09",
-  "tipo": "campeggio",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "campeggio",
+  "extra": {}
  },
  {
+  "arrivo": "2026-07-10",
+  "partenza": "2026-07-13",
   "nazione": "Italia",
   "localita": "S. Stefano di Cadore",
   "area": "Area camper Gasperina",
@@ -911,13 +963,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-07-10",
-  "partenza": "2026-07-13",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2026-07-13",
+  "partenza": "2026-07-13",
   "nazione": "Italia",
   "localita": "Sappada",
   "area": "",
@@ -929,13 +982,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-07-13",
-  "partenza": "2026-07-13",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2026-07-13",
+  "partenza": "2026-07-13",
   "nazione": "Italia",
   "localita": "Pesariis",
   "area": "",
@@ -947,13 +1001,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-07-13",
-  "partenza": "2026-07-13",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2026-07-13",
+  "partenza": "2026-07-13",
   "nazione": "Italia",
   "localita": "Colle Rest",
   "area": "",
@@ -965,13 +1020,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-07-13",
-  "partenza": "2026-07-13",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2026-07-13",
+  "partenza": "2026-07-13",
   "nazione": "Italia",
   "localita": "Tramonti di Sopra",
   "area": "Area camper Peak",
@@ -983,13 +1039,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-07-13",
-  "partenza": "2026-07-13",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2026-07-14",
+  "partenza": "2026-07-14",
   "nazione": "Italia",
   "localita": "Spilimbergo",
   "area": "",
@@ -1001,13 +1058,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-07-14",
-  "partenza": "2026-07-14",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2026-07-14",
+  "partenza": "2026-07-19",
   "nazione": "Italia",
   "localita": "S. Stefano di Cadore",
   "area": "Area camper Gasperina",
@@ -1019,13 +1077,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-07-14",
-  "partenza": "2026-07-19",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2026-08-01",
+  "partenza": "2026-08-05",
   "nazione": "Italia",
   "localita": "Fraisse Usseaux",
   "area": "Area camper Magic Forest",
@@ -1037,13 +1096,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-08-01",
-  "partenza": "2026-08-05",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2026-08-08",
+  "partenza": "2026-08-19",
   "nazione": "Italia",
   "localita": "Ormea",
   "area": "Area camper Pollicino",
@@ -1055,13 +1115,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-08-08",
-  "partenza": "2026-08-19",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2026-08-27",
+  "partenza": "2026-08-27",
   "nazione": "Francia",
   "localita": "Tenda",
   "area": "",
@@ -1073,13 +1134,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-08-27",
-  "partenza": "2026-08-27",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2026-08-27",
+  "partenza": "2026-08-27",
   "nazione": "Francia",
   "localita": "La Brigue",
   "area": "Camping La Pra Reound",
@@ -1091,13 +1153,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-08-27",
-  "partenza": "2026-08-27",
-  "tipo": "campeggio",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "campeggio",
+  "extra": {}
  },
  {
+  "arrivo": "2026-08-28",
+  "partenza": "2026-08-28",
   "nazione": "Francia",
   "localita": "Notre Dame des Fontaines",
   "area": "",
@@ -1109,13 +1172,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-08-28",
-  "partenza": "2026-08-28",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2026-08-28",
+  "partenza": "2026-08-28",
   "nazione": "Italia",
   "localita": "Saorge",
   "area": "",
@@ -1127,13 +1191,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-08-28",
-  "partenza": "2026-08-28",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2026-08-28",
+  "partenza": "2026-08-30",
   "nazione": "Italia",
   "localita": "Valle Crosia",
   "area": "Camping Valle Crosia",
@@ -1145,13 +1210,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-08-28",
-  "partenza": "2026-08-30",
-  "tipo": "campeggio",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "campeggio",
+  "extra": {}
  },
  {
+  "arrivo": "2026-09-16",
+  "partenza": "2026-09-16",
   "nazione": "Italia",
   "localita": "Parma",
   "area": "Area camper Fiera",
@@ -1163,13 +1229,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-09-16",
-  "partenza": "2026-09-16",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2026-09-17",
+  "partenza": "2026-09-17",
   "nazione": "Italia",
   "localita": "Parma",
   "area": "",
@@ -1181,13 +1248,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-09-17",
-  "partenza": "2026-09-17",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2026-09-17",
+  "partenza": "2026-09-17",
   "nazione": "Italia",
   "localita": "Lucignano",
   "area": "Area camper comunale Lucignano",
@@ -1199,13 +1267,14 @@ const VIAGGI = [
   "mappa_luogo": "https://maps.app.goo.gl/3o6gbvQvmrgafnfS8",
   "album": "https://photos.app.goo.gl/iTFR66uvyqMW1Dxw9",
   "link": "",
-  "arrivo": "2026-09-17",
-  "partenza": "2026-09-17",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2026-09-18",
+  "partenza": "2026-09-18",
   "nazione": "Italia",
   "localita": "Lucignano",
   "area": "Area camper comunale Lucignano",
@@ -1217,13 +1286,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "https://photos.app.goo.gl/iTFR66uvyqMW1Dxw9",
   "link": "",
-  "arrivo": "2026-09-18",
-  "partenza": "2026-09-18",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2026-09-19",
+  "partenza": "2026-09-19",
   "nazione": "Italia",
   "localita": "Castiglione del Lago",
   "area": "Area camper comunale Castiglione del Lago",
@@ -1235,13 +1305,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-09-19",
-  "partenza": "2026-09-19",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2026-09-20",
+  "partenza": "2026-09-20",
   "nazione": "Italia",
   "localita": "Rasiglia",
   "area": "",
@@ -1253,13 +1324,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-09-20",
-  "partenza": "2026-09-20",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2026-09-20",
+  "partenza": "2026-09-20",
   "nazione": "Italia",
   "localita": "Norcia",
   "area": "",
@@ -1271,13 +1343,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-09-20",
-  "partenza": "2026-09-20",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2026-09-20",
+  "partenza": "2026-09-20",
   "nazione": "Italia",
   "localita": "Amatrice",
   "area": "Area camper Casale Nibbi",
@@ -1289,13 +1362,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-09-20",
-  "partenza": "2026-09-20",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2026-09-21",
+  "partenza": "2026-09-21",
   "nazione": "Italia",
   "localita": "Amatrice",
   "area": "",
@@ -1307,13 +1381,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-09-21",
-  "partenza": "2026-09-21",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2026-09-21",
+  "partenza": "2026-09-21",
   "nazione": "Italia",
   "localita": "L'Aquila",
   "area": "Area camper comunale L'Aquila",
@@ -1325,13 +1400,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-09-21",
-  "partenza": "2026-09-21",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2026-09-22",
+  "partenza": "2026-09-22",
   "nazione": "Italia",
   "localita": "L'Aquila",
   "area": "",
@@ -1343,13 +1419,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-09-22",
-  "partenza": "2026-09-22",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2026-09-22",
+  "partenza": "2026-09-22",
   "nazione": "Italia",
   "localita": "S. Stefano di Sessanio",
   "area": "Agricamping Sessanio",
@@ -1361,13 +1438,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-09-22",
-  "partenza": "2026-09-22",
-  "tipo": "campeggio",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "campeggio",
+  "extra": {}
  },
  {
+  "arrivo": "2026-09-23",
+  "partenza": "2026-09-23",
   "nazione": "Italia",
   "localita": "S. Stefano di Sessanio",
   "area": "",
@@ -1379,13 +1457,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-09-23",
-  "partenza": "2026-09-23",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2026-09-23",
+  "partenza": "2026-09-23",
   "nazione": "Italia",
   "localita": "Sulmona",
   "area": "Area camper/parcheggio",
@@ -1397,13 +1476,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-09-23",
-  "partenza": "2026-09-23",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2026-09-23",
+  "partenza": "2026-09-23",
   "nazione": "Italia",
   "localita": "Villetta Barrea",
   "area": "Camping La Quite",
@@ -1415,13 +1495,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-09-23",
-  "partenza": "2026-09-23",
-  "tipo": "campeggio",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "campeggio",
+  "extra": {}
  },
  {
+  "arrivo": "2026-09-24",
+  "partenza": "2026-09-26",
   "nazione": "Italia",
   "localita": "Petacciato",
   "area": "Villaggio la Torre",
@@ -1433,13 +1514,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-09-24",
-  "partenza": "2026-09-26",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2026-09-27",
+  "partenza": "2026-09-27",
   "nazione": "Italia",
   "localita": "Rocca San Giovanni",
   "area": "Area camper Costa dei Trabocchi",
@@ -1451,13 +1533,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-09-27",
-  "partenza": "2026-09-27",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2026-09-28",
+  "partenza": "2026-09-28",
   "nazione": "Italia",
   "localita": "Rocca San Giovanni",
   "area": "",
@@ -1469,13 +1552,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-09-28",
-  "partenza": "2026-09-28",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2026-09-28",
+  "partenza": "2026-09-28",
   "nazione": "Italia",
   "localita": "Cologna",
   "area": "Area camper Paradiso",
@@ -1487,13 +1571,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-09-28",
-  "partenza": "2026-09-28",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2026-09-29",
+  "partenza": "2026-09-29",
   "nazione": "Italia",
   "localita": "Corinaldo",
   "area": "Area camper comunale Corinaldo",
@@ -1505,13 +1590,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-09-29",
-  "partenza": "2026-09-29",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2026-09-30",
+  "partenza": "2026-09-30",
   "nazione": "Italia",
   "localita": "Urbino",
   "area": "",
@@ -1523,13 +1609,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-09-30",
-  "partenza": "2026-09-30",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2026-09-30",
+  "partenza": "2026-09-30",
   "nazione": "Italia",
   "localita": "Gradara",
   "area": "",
@@ -1541,13 +1628,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-09-30",
-  "partenza": "2026-09-30",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2026-09-30",
+  "partenza": "2026-09-30",
   "nazione": "Italia",
   "localita": "Cesena",
   "area": "Agricamping La Stadera",
@@ -1559,13 +1647,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-09-30",
-  "partenza": "2026-09-30",
-  "tipo": "campeggio",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "campeggio",
+  "extra": {}
  },
  {
+  "arrivo": "2026-11-13",
+  "partenza": "2026-11-13",
   "nazione": "Italia",
   "localita": "Montichiari",
   "area": "",
@@ -1577,13 +1666,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-11-13",
-  "partenza": "2026-11-13",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2026-11-13",
+  "partenza": "2026-11-13",
   "nazione": "Italia",
   "localita": "Sirmione",
   "area": "Garda Agricamping",
@@ -1595,13 +1685,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-11-13",
-  "partenza": "2026-11-13",
-  "tipo": "campeggio",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "campeggio",
+  "extra": {}
  },
  {
+  "arrivo": "2026-11-14",
+  "partenza": "2026-11-14",
   "nazione": "Italia",
   "localita": "Peschiera del Garda",
   "area": "Area camper Peschiera del Garda",
@@ -1613,13 +1704,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-11-14",
-  "partenza": "2026-11-14",
-  "tipo": "area camper",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "area camper",
+  "extra": {}
  },
  {
+  "arrivo": "2026-11-15",
+  "partenza": "2026-11-15",
   "nazione": "Italia",
   "localita": "Castellaro Lagusello",
   "area": "",
@@ -1631,13 +1723,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-11-15",
-  "partenza": "2026-11-15",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2026-11-15",
+  "partenza": "2026-11-15",
   "nazione": "Italia",
   "localita": "Soncino",
   "area": "",
@@ -1649,13 +1742,14 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-11-15",
-  "partenza": "2026-11-15",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2026-11-15",
+  "partenza": "2026-11-15",
   "nazione": "Italia",
   "localita": "Asti",
   "area": "Agripassione",
@@ -1667,31 +1761,33 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "",
   "link": "",
-  "arrivo": "2026-11-15",
-  "partenza": "2026-11-15",
-  "tipo": "agriturismo",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "agriturismo",
+  "extra": {}
  },
  {
+  "arrivo": "2026-11-16",
+  "partenza": "2026-11-16",
   "nazione": "Italia",
   "localita": "Casorzo",
   "area": "",
-  "note": "Acquisto vini cantina vinicola di Casorzo",
+  "note": "Acquisto vini cantina vinicola di Casorzo, preso il Ruchè",
   "ristorante": "",
   "mappa_loc": "",
   "mappa_area": "",
   "mappa_rist": "",
-  "mappa_luogo": "https://photos.app.goo.gl/wu7pgaP9xoUNwMQH6",
-  "album": "",
+  "mappa_luogo": "",
+  "album": "https://photos.app.goo.gl/wu7pgaP9xoUNwMQH6",
   "link": "https://maps.app.goo.gl/9A2dgnnANXPxaYrGA",
-  "arrivo": "2026-11-16",
-  "partenza": "2026-11-16",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
  },
  {
+  "arrivo": "2026-11-16",
+  "partenza": "2026-11-16",
   "nazione": "Italia",
   "localita": "Altavilla",
   "area": "",
@@ -1703,10 +1799,31 @@ const VIAGGI = [
   "mappa_luogo": "",
   "album": "https://photos.app.goo.gl/tBw4KibxSfFsoN3B7",
   "link": "",
-  "arrivo": "2026-11-16",
-  "partenza": "2026-11-16",
-  "tipo": "",
   "lat": null,
-  "lon": null
+  "lon": null,
+  "tipo": "",
+  "extra": {}
+ },
+ {
+  "arrivo": "2026-12-06",
+  "partenza": "2026-12-07",
+  "nazione": "Italia",
+  "localita": "Buttigliera Alta",
+  "area": "",
+  "note": "Prova Buttigliera",
+  "ristorante": "La rava e la fava",
+  "mappa_loc": "https://maps.app.goo.gl/vx68Zxzu7bN88RWQ6",
+  "mappa_area": "",
+  "mappa_rist": "https://maps.app.goo.gl/vFRJAmNo4nC636hV9",
+  "mappa_luogo": "",
+  "album": "https://photos.app.goo.gl/44C7bRG2wLwPmFrd7",
+  "link": "",
+  "lat": null,
+  "lon": null,
+  "tipo": "",
+  "extra": {
+   "Notizie utili": "residenza abituale"
+  }
  }
 ];
+const AGGIORNATO = "06/12/2026 15:03";
