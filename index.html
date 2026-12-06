@@ -87,13 +87,18 @@ function fill(){
   $("naz").innerHTML='<option value="">Ogni nazione</option>'+nz.map(n=>`<option>${esc(n)}</option>`).join("");
   const an=[...new Set(VIAGGI.map(x=>x.arrivo.slice(0,4)))].sort();
   $("anno").innerHTML='<option value="">Ogni anno</option>'+an.map(n=>`<option>${n}</option>`).join("");
+  const ex=[];VIAGGI.forEach(x=>Object.keys(x.extra||{}).forEach(k=>{if(!ex.includes(k))ex.push(k)}));
+  $("tipo").insertAdjacentHTML("afterend",ex.map(k=>{
+    const v=[...new Set(VIAGGI.map(x=>(x.extra||{})[k]).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"it"));
+    return v.length&&v.length<=40?`<select data-x="${esc(k)}" aria-label="${esc(k)}"><option value="">${esc(k)}: tutte</option>${v.map(o=>`<option>${esc(o)}</option>`).join("")}</select>`:""}).join(""));
+  document.querySelectorAll("select[data-x]").forEach(s=>s.addEventListener("input",disegna));
   const loc=new Set(VIAGGI.map(x=>x.localita)),aree=new Set(VIAGGI.filter(x=>x.area).map(x=>x.area));
   const nt=VIAGGI.reduce((s,x)=>s+notti(x),0);
   $("stats").innerHTML=`<span><b>${VIAGGI.length}</b>tappe</span><span><b>${loc.size}</b>località</span><span><b>${aree.size}</b>aree e campeggi</span><span><b>${nz.length}</b>nazioni</span>`;
 }
 function filtra(){
-  const q=norm($("q").value).split(/\s+/).filter(Boolean),n=$("naz").value,a=$("anno").value,t=$("tipo").value;
-  return VIAGGI.filter(x=>q.every(w=>x.h.includes(w))&&(!n||x.nazione===n)&&(!a||x.arrivo.startsWith(a)||x.partenza.startsWith(a))&&(!t||x.tipo===t));
+  const q=norm($("q").value).split(/\s+/).filter(Boolean),n=$("naz").value,a=$("anno").value,t=$("tipo").value,xf=[...document.querySelectorAll("select[data-x]")];
+  return VIAGGI.filter(x=>q.every(w=>x.h.includes(w))&&(!n||x.nazione===n)&&(!a||x.arrivo.startsWith(a)||x.partenza.startsWith(a))&&(!t||x.tipo===t)&&xf.every(s=>!s.value||(x.extra||{})[s.dataset.x]===s.value));
 }
 const A=(u,t,c="")=>u?`<a${c?` class="${c}"`:""} href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t);
 function det(x){

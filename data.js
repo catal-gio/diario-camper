@@ -1696,10 +1696,10 @@ const VIAGGI = [
   "nazione": "Italia",
   "localita": "Peschiera del Garda",
   "area": "Area camper Peschiera del Garda",
-  "note": "Passeggiata nel borgo",
+  "note": "Passeggiata nel borgo e visita alla città",
   "ristorante": "",
-  "mappa_loc": "",
-  "mappa_area": "",
+  "mappa_loc": "https://maps.app.goo.gl/bHJPWtHBBDadDdxM9",
+  "mappa_area": "https://maps.app.goo.gl/83X6kcNbp7oD46618",
   "mappa_rist": "",
   "mappa_luogo": "",
   "album": "",
@@ -1707,7 +1707,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Veneto",
+   "Provincia": "Verona"
+  }
  },
  {
   "arrivo": "2026-11-15",
@@ -1783,7 +1786,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Piemonte",
+   "Provincia": "Asti"
+  }
  },
  {
   "arrivo": "2026-11-16",
@@ -1802,7 +1808,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Piemonte",
+   "Provincia": "Asti"
+  }
  },
  {
   "arrivo": "2026-12-06",
@@ -1822,8 +1831,10 @@ const VIAGGI = [
   "lon": null,
   "tipo": "",
   "extra": {
+   "Regione": "Piemonte",
+   "Provincia": "Torino",
    "Notizie utili": "residenza abituale"
   }
  }
 ];
-const AGGIORNATO = "06/12/2026 15:03";
+const AGGIORNATO = "06/12/2026 17:53";
