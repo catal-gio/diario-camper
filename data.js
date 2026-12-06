@@ -16,7 +16,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Piemonte",
+   "Provincia": "Cuneo"
+  }
  },
  {
   "arrivo": "2025-09-20",
@@ -35,7 +38,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Piemonte",
+   "Provincia": "Cuneo"
+  }
  },
  {
   "arrivo": "2025-09-20",
@@ -54,7 +60,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Piemonte",
+   "Provincia": "Cuneo"
+  }
  },
  {
   "arrivo": "2025-09-20",
@@ -73,7 +82,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "agriturismo",
-  "extra": {}
+  "extra": {
+   "Regione": "Piemonte",
+   "Provincia": "Cuneo"
+  }
  },
  {
   "arrivo": "2025-09-21",
@@ -92,7 +104,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Piemonte",
+   "Provincia": "Cuneo"
+  }
  },
  {
   "arrivo": "2025-09-21",
@@ -111,7 +126,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Piemonte",
+   "Provincia": "Cuneo"
+  }
  },
  {
   "arrivo": "2025-10-04",
@@ -130,7 +148,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Piemonte",
+   "Provincia": "Cuneo"
+  }
  },
  {
   "arrivo": "2025-10-05",
@@ -149,7 +170,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Piemonte",
+   "Provincia": "Cuneo"
+  }
  },
  {
   "arrivo": "2025-10-17",
@@ -168,7 +192,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Piemonte",
+   "Provincia": "Biella"
+  }
  },
  {
   "arrivo": "2025-11-07",
@@ -187,7 +214,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Piemonte",
+   "Provincia": "Biella"
+  }
  },
  {
   "arrivo": "2025-11-28",
@@ -206,7 +236,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "campeggio",
-  "extra": {}
+  "extra": {
+   "Regione": "Liguria",
+   "Provincia": "Imperia"
+  }
  },
  {
   "arrivo": "2025-12-26",
@@ -225,7 +258,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Toscana",
+   "Provincia": "Lucca"
+  }
  },
  {
   "arrivo": "2025-12-27",
@@ -244,7 +280,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Toscana",
+   "Provincia": "Lucca"
+  }
  },
  {
   "arrivo": "2025-12-27",
@@ -263,7 +302,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Toscana",
+   "Provincia": "Livorno"
+  }
  },
  {
   "arrivo": "2025-12-28",
@@ -282,7 +324,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Piemonte",
+   "Provincia": "Biella"
+  }
  },
  {
   "arrivo": "2025-12-28",
@@ -301,7 +346,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Toscana",
+   "Provincia": "Grosseto"
+  }
  },
  {
   "arrivo": "2025-12-28",
@@ -320,7 +368,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Toscana",
+   "Provincia": "Livorno"
+  }
  },
  {
   "arrivo": "2025-12-29",
@@ -339,7 +390,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Toscana",
+   "Provincia": "Siena"
+  }
  },
  {
   "arrivo": "2025-12-29",
@@ -358,7 +412,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "campeggio",
-  "extra": {}
+  "extra": {
+   "Regione": "Toscana",
+   "Provincia": "Firenze"
+  }
  },
  {
   "arrivo": "2025-12-31",
@@ -377,7 +434,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Toscana",
+   "Provincia": "Massa-Carrara"
+  }
  },
  {
   "arrivo": "2026-02-15",
@@ -396,7 +456,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "campeggio",
-  "extra": {}
+  "extra": {
+   "Regione": "Liguria",
+   "Provincia": "Imperia"
+  }
  },
  {
   "arrivo": "2026-02-16",
@@ -415,7 +478,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Liguria",
+   "Provincia": "Imperia"
+  }
  },
  {
   "arrivo": "2026-02-16",
@@ -434,7 +500,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Liguria",
+   "Provincia": "Imperia"
+  }
  },
  {
   "arrivo": "2026-02-16",
@@ -453,7 +522,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Liguria",
+   "Provincia": "Imperia"
+  }
  },
  {
   "arrivo": "2026-02-16",
@@ -472,7 +544,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "campeggio",
-  "extra": {}
+  "extra": {
+   "Regione": "Liguria",
+   "Provincia": "Imperia"
+  }
  },
  {
   "arrivo": "2026-02-17",
@@ -491,7 +566,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Liguria",
+   "Provincia": "Savona"
+  }
  },
  {
   "arrivo": "2026-02-17",
@@ -510,7 +588,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Liguria",
+   "Provincia": "Imperia"
+  }
  },
  {
   "arrivo": "2026-03-22",
@@ -529,7 +610,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Emilia-Romagna",
+   "Provincia": "Piacenza"
+  }
  },
  {
   "arrivo": "2026-03-22",
@@ -548,7 +632,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Emilia-Romagna",
+   "Provincia": "Piacenza"
+  }
  },
  {
   "arrivo": "2026-03-23",
@@ -567,7 +654,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Emilia-Romagna",
+   "Provincia": "Piacenza"
+  }
  },
  {
   "arrivo": "2026-03-23",
@@ -586,7 +676,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Emilia-Romagna",
+   "Provincia": "Piacenza"
+  }
  },
  {
   "arrivo": "2026-03-23",
@@ -605,7 +698,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Emilia-Romagna",
+   "Provincia": "Parma"
+  }
  },
  {
   "arrivo": "2026-03-23",
@@ -624,7 +720,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Piemonte",
+   "Provincia": "Asti"
+  }
  },
  {
   "arrivo": "2026-04-10",
@@ -643,7 +742,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Veneto",
+   "Provincia": "Verona"
+  }
  },
  {
   "arrivo": "2026-04-10",
@@ -662,7 +764,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Veneto",
+   "Provincia": "Verona"
+  }
  },
  {
   "arrivo": "2026-04-11",
@@ -681,7 +786,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Veneto",
+   "Provincia": "Verona"
+  }
  },
  {
   "arrivo": "2026-04-11",
@@ -700,7 +808,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Lombardia",
+   "Provincia": "Mantova"
+  }
  },
  {
   "arrivo": "2026-04-12",
@@ -719,7 +830,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Lombardia",
+   "Provincia": "Mantova"
+  }
  },
  {
   "arrivo": "2026-04-18",
@@ -738,7 +852,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Piemonte",
+   "Provincia": "Torino"
+  }
  },
  {
   "arrivo": "2026-05-01",
@@ -757,7 +874,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Piemonte",
+   "Provincia": "Asti"
+  }
  },
  {
   "arrivo": "2026-05-16",
@@ -776,7 +896,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Piemonte",
+   "Provincia": "Cuneo"
+  }
  },
  {
   "arrivo": "2026-05-16",
@@ -795,7 +918,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Piemonte",
+   "Provincia": "Cuneo"
+  }
  },
  {
   "arrivo": "2026-05-17",
@@ -814,7 +940,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Piemonte",
+   "Provincia": "Cuneo"
+  }
  },
  {
   "arrivo": "2026-05-18",
@@ -833,7 +962,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Piemonte",
+   "Provincia": "Cuneo"
+  }
  },
  {
   "arrivo": "2026-05-30",
@@ -852,7 +984,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Piemonte",
+   "Provincia": "Cuneo"
+  }
  },
  {
   "arrivo": "2026-06-21",
@@ -871,7 +1006,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Piemonte",
+   "Provincia": "Verbano-Cusio-Ossola"
+  }
  },
  {
   "arrivo": "2026-07-07",
@@ -890,7 +1028,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Lombardia",
+   "Provincia": "Mantova"
+  }
  },
  {
   "arrivo": "2026-07-07",
@@ -909,7 +1050,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Friuli-Venezia Giulia",
+   "Provincia": "Pordenone"
+  }
  },
  {
   "arrivo": "2026-07-08",
@@ -928,7 +1072,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Friuli-Venezia Giulia",
+   "Provincia": "Pordenone"
+  }
  },
  {
   "arrivo": "2026-07-09",
@@ -947,7 +1094,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "campeggio",
-  "extra": {}
+  "extra": {
+   "Regione": "Friuli-Venezia Giulia",
+   "Provincia": "Pordenone"
+  }
  },
  {
   "arrivo": "2026-07-10",
@@ -966,7 +1116,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Veneto",
+   "Provincia": "Belluno"
+  }
  },
  {
   "arrivo": "2026-07-13",
@@ -985,7 +1138,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Friuli-Venezia Giulia",
+   "Provincia": "Udine"
+  }
  },
  {
   "arrivo": "2026-07-13",
@@ -1004,7 +1160,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Friuli-Venezia Giulia",
+   "Provincia": "Udine"
+  }
  },
  {
   "arrivo": "2026-07-13",
@@ -1023,7 +1182,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Friuli-Venezia Giulia",
+   "Provincia": "Udine"
+  }
  },
  {
   "arrivo": "2026-07-13",
@@ -1042,7 +1204,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Friuli-Venezia Giulia",
+   "Provincia": "Pordenone"
+  }
  },
  {
   "arrivo": "2026-07-14",
@@ -1061,7 +1226,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Friuli-Venezia Giulia",
+   "Provincia": "Pordenone"
+  }
  },
  {
   "arrivo": "2026-07-14",
@@ -1080,7 +1248,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Veneto",
+   "Provincia": "Belluno"
+  }
  },
  {
   "arrivo": "2026-08-01",
@@ -1099,7 +1270,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Piemonte",
+   "Provincia": "Torino"
+  }
  },
  {
   "arrivo": "2026-08-08",
@@ -1118,7 +1292,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Piemonte",
+   "Provincia": "Cuneo"
+  }
  },
  {
   "arrivo": "2026-08-27",
@@ -1137,7 +1314,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Provenza-Alpi-Costa Azzurra",
+   "Provincia": "Alpi Marittime"
+  }
  },
  {
   "arrivo": "2026-08-27",
@@ -1156,7 +1336,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "campeggio",
-  "extra": {}
+  "extra": {
+   "Regione": "Provenza-Alpi-Costa Azzurra",
+   "Provincia": "Alpi Marittime"
+  }
  },
  {
   "arrivo": "2026-08-28",
@@ -1175,12 +1358,15 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Provenza-Alpi-Costa Azzurra",
+   "Provincia": "Alpi Marittime"
+  }
  },
  {
   "arrivo": "2026-08-28",
   "partenza": "2026-08-28",
-  "nazione": "Italia",
+  "nazione": "Francia",
   "localita": "Saorge",
   "area": "",
   "note": "Passeggiata nel borgo",
@@ -1194,7 +1380,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Provenza-Alpi-Costa Azzurra",
+   "Provincia": "Alpi Marittime"
+  }
  },
  {
   "arrivo": "2026-08-28",
@@ -1213,7 +1402,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "campeggio",
-  "extra": {}
+  "extra": {
+   "Regione": "Liguria",
+   "Provincia": "Imperia"
+  }
  },
  {
   "arrivo": "2026-09-16",
@@ -1232,7 +1424,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Emilia-Romagna",
+   "Provincia": "Parma"
+  }
  },
  {
   "arrivo": "2026-09-17",
@@ -1251,7 +1446,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Emilia-Romagna",
+   "Provincia": "Parma"
+  }
  },
  {
   "arrivo": "2026-09-17",
@@ -1270,7 +1468,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Toscana",
+   "Provincia": "Arezzo"
+  }
  },
  {
   "arrivo": "2026-09-18",
@@ -1289,7 +1490,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Toscana",
+   "Provincia": "Arezzo"
+  }
  },
  {
   "arrivo": "2026-09-19",
@@ -1308,7 +1512,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Umbria",
+   "Provincia": "Perugia"
+  }
  },
  {
   "arrivo": "2026-09-20",
@@ -1327,7 +1534,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Umbria",
+   "Provincia": "Perugia"
+  }
  },
  {
   "arrivo": "2026-09-20",
@@ -1346,7 +1556,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Umbria",
+   "Provincia": "Perugia"
+  }
  },
  {
   "arrivo": "2026-09-20",
@@ -1365,7 +1578,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Lazio",
+   "Provincia": "Rieti"
+  }
  },
  {
   "arrivo": "2026-09-21",
@@ -1384,7 +1600,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Lazio",
+   "Provincia": "Rieti"
+  }
  },
  {
   "arrivo": "2026-09-21",
@@ -1403,7 +1622,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Abruzzo",
+   "Provincia": "L'Aquila"
+  }
  },
  {
   "arrivo": "2026-09-22",
@@ -1422,7 +1644,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Abruzzo",
+   "Provincia": "L'Aquila"
+  }
  },
  {
   "arrivo": "2026-09-22",
@@ -1441,7 +1666,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "campeggio",
-  "extra": {}
+  "extra": {
+   "Regione": "Abruzzo",
+   "Provincia": "L'Aquila"
+  }
  },
  {
   "arrivo": "2026-09-23",
@@ -1460,7 +1688,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Abruzzo",
+   "Provincia": "L'Aquila"
+  }
  },
  {
   "arrivo": "2026-09-23",
@@ -1479,7 +1710,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Abruzzo",
+   "Provincia": "L'Aquila"
+  }
  },
  {
   "arrivo": "2026-09-23",
@@ -1498,7 +1732,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "campeggio",
-  "extra": {}
+  "extra": {
+   "Regione": "Abruzzo",
+   "Provincia": "L'Aquila"
+  }
  },
  {
   "arrivo": "2026-09-24",
@@ -1517,7 +1754,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Molise",
+   "Provincia": "Campobasso"
+  }
  },
  {
   "arrivo": "2026-09-27",
@@ -1536,7 +1776,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Abruzzo",
+   "Provincia": "Chieti"
+  }
  },
  {
   "arrivo": "2026-09-28",
@@ -1555,7 +1798,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Abruzzo",
+   "Provincia": "Chieti"
+  }
  },
  {
   "arrivo": "2026-09-28",
@@ -1574,7 +1820,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Abruzzo",
+   "Provincia": "Teramo"
+  }
  },
  {
   "arrivo": "2026-09-29",
@@ -1593,7 +1842,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "area camper",
-  "extra": {}
+  "extra": {
+   "Regione": "Marche",
+   "Provincia": "Ancona"
+  }
  },
  {
   "arrivo": "2026-09-30",
@@ -1612,7 +1864,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Marche",
+   "Provincia": "Pesaro e Urbino"
+  }
  },
  {
   "arrivo": "2026-09-30",
@@ -1631,7 +1886,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Marche",
+   "Provincia": "Pesaro e Urbino"
+  }
  },
  {
   "arrivo": "2026-09-30",
@@ -1650,7 +1908,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "campeggio",
-  "extra": {}
+  "extra": {
+   "Regione": "Emilia-Romagna",
+   "Provincia": "Forlì-Cesena"
+  }
  },
  {
   "arrivo": "2026-11-13",
@@ -1669,7 +1930,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Lombardia",
+   "Provincia": "Brescia"
+  }
  },
  {
   "arrivo": "2026-11-13",
@@ -1688,7 +1952,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "campeggio",
-  "extra": {}
+  "extra": {
+   "Regione": "Lombardia",
+   "Provincia": "Brescia"
+  }
  },
  {
   "arrivo": "2026-11-14",
@@ -1729,7 +1996,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Lombardia",
+   "Provincia": "Mantova"
+  }
  },
  {
   "arrivo": "2026-11-15",
@@ -1748,7 +2018,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "",
-  "extra": {}
+  "extra": {
+   "Regione": "Lombardia",
+   "Provincia": "Cremona"
+  }
  },
  {
   "arrivo": "2026-11-15",
@@ -1767,7 +2040,10 @@ const VIAGGI = [
   "lat": null,
   "lon": null,
   "tipo": "agriturismo",
-  "extra": {}
+  "extra": {
+   "Regione": "Piemonte",
+   "Provincia": "Asti"
+  }
  },
  {
   "arrivo": "2026-11-16",
@@ -1780,9 +2056,9 @@ const VIAGGI = [
   "mappa_loc": "",
   "mappa_area": "",
   "mappa_rist": "",
-  "mappa_luogo": "",
+  "mappa_luogo": "https://maps.app.goo.gl/9A2dgnnANXPxaYrGA",
   "album": "https://photos.app.goo.gl/wu7pgaP9xoUNwMQH6",
-  "link": "https://maps.app.goo.gl/9A2dgnnANXPxaYrGA",
+  "link": "",
   "lat": null,
   "lon": null,
   "tipo": "",
@@ -1837,4 +2113,4 @@ const VIAGGI = [
   }
  }
 ];
-const AGGIORNATO = "06/12/2026 17:53";
+const AGGIORNATO = "06/12/2026 18:55";
