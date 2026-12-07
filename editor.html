@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Editor delle tappe</title>
+<style>
+:root{--bg:#eef2f3;--card:#fff;--ink:#1b2a33;--mute:#5d6f78;--line:#d3dde1;--pet:#1f4e5f;--sun:#e0a82e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:var(--pet);color:#fff;padding:22px 16px 16px;border-bottom:6px solid var(--sun)}
+.w{max-width:900px;margin:0 auto}
+h1{font:700 clamp(1.5rem,5vw,2rem)/1.1 Georgia,serif;margin:0 0 4px}
+header p{margin:0;opacity:.85}
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);padding:12px 16px;border-bottom:1px solid var(--line)}
+input,textarea,button{font:inherit;color:var(--ink)}
+#q{width:100%;padding:11px 14px;border:2px solid var(--pet);border-radius:8px}
+button{padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:#fff;cursor:pointer}
+button.pri{background:var(--pet);color:#fff;border-color:var(--pet)}
+.act{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+#stato{margin-top:8px;color:var(--mute);font-size:.92rem}
+#stato.sp{color:#8a5200;font-weight:600}
+main{padding:8px 16px 48px}
+.r{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--pet);border-radius:8px;padding:10px 14px;margin:8px 0}
+.d{color:var(--mute);font-size:.88rem}.l{font-weight:700;font-size:1.05rem}
+.t{display:inline-block;background:#e3edf0;color:var(--pet);border-radius:99px;padding:1px 10px;font-size:.82rem}
+.ch{display:inline-block;border-radius:6px;font-size:.78rem;padding:0 8px;margin:5px 4px 0 0;border:1px dashed #b9c6cc;color:#8497a0}
+.ch.si{border:1px solid var(--pet);background:#e3edf0;color:var(--pet);font-weight:600}
+.fld input.pieno,.fld textarea.pieno{background:#eef7f0;border-color:#8fbf9f}
+.n{margin:2px 0 0}.empty{color:var(--mute)}
+dialog{border:none;border-radius:12px;width:92vw;max-width:640px;max-height:92vh;overflow:auto;padding:18px}
+dialog::backdrop{background:rgba(0,0,0,.45)}
+dialog h2{font:700 1.3rem Georgia,serif;color:var(--pet);margin:0 0 6px}
+.fld{margin-top:10px}.fh{display:flex;justify-content:space-between;align-items:center;font-size:.9rem;color:var(--mute)}
+.fh button{padding:0 11px;margin-left:4px;font-size:.8rem;line-height:1.7}
+.fld input,.fld textarea{width:100%;padding:8px;border:1px solid var(--line);border-radius:8px;margin-top:2px}
+#err{color:#b3261e;margin:8px 0 0}
+.o{display:flex;align-items:center;gap:8px;padding:5px 0;border-bottom:1px solid var(--line)}.o span{flex:1}.o button{padding:2px 14px}
+</style>
+</head>
+<body>
+<header><div class="w"><h1>Editor delle tappe</h1><p>Modifica o aggiungi tappe: «Salva» aggiorna l'Excel e crea il nuovo data.js</p></div></header>
+<div class="bar"><div class="w">
+<input id="q" type="search" placeholder="Cerca una tappa da modificare (località, area, data...)" aria-label="Cerca">
+<div class="act">
+<button id="nuova" class="pri">+ Nuova tappa</button>
+<button id="sv" class="pri">Salva (Excel + data.js)</button>
+<button id="col">+ Colonna</button>
+<button id="ord">Ordina campi</button>
+<select id="manca" aria-label="Mostra solo le tappe a cui manca un campo"></select>
+</div>
+<div id="stato"></div><div id="ver" class="d"></div>
+</div></div>
+<main class="w"><div id="out"></div></main>
+<dialog id="dlg">
+<h2 id="dt"></h2>
+<div id="campi"></div>
+<p id="err" role="alert"></p>
+<div class="act"><button id="ok" class="pri">Salva</button><button id="no">Annulla</button></div>
+</dialog>
+<dialog id="dlo">
+<h2>Ordine dei campi</h2>
+<p class="d">Sposta i campi con le frecce: questo è l'ordine in cui compaiono nella finestra di modifica e nelle colonne dell'Excel (dopo il salvataggio). Le colonne che hai aggiunto tu si possono anche rinominare o eliminare; quelle di base no, perché il sito ne ha bisogno.</p>
+<div id="lista"></div>
+<div class="act"><button id="okord" class="pri">Fatto</button></div>
+</dialog>
+<script>
+const $=id=>document.getElementById(id);
+const norm=s=>String(s).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const A="Data Arrivo",P="Data Partenza",L="Località",AR="Area / Campeggio",N="Note e Luoghi visitati";
+const FISSE=["Data Arrivo","Data Partenza","Nazione","Località","Area / Campeggio","Note e Luoghi visitati","Ristorante","Mappa Località","Mappa Area","Mappa Ristorante","Mappa Luogo","Album Foto","Link","Lat","Lon"].map(s=>s.toLowerCase());
+let col=[],dati=[],ver={},sporco=false,corr=null;
+const dIt=iso=>iso?new Date(iso+"T12:00:00").toLocaleDateString("it-IT",{day:"numeric",month:"short",year:"numeric"}):"";
+const perData=(a,b)=>(a[A]||"").localeCompare(b[A]||"");
+async function carica(){
+  try{const r=await fetch("/api/dati"),j=await r.json();if(!r.ok)throw new Error(j.errore);col=j.colonne;dati=j.righe;ver=j;disegna()}
+  catch(e){$("out").innerHTML='<p class="empty">Non riesco a leggere i dati ('+esc(e.message)+').<br>Apri l\'editor con <b>avvia_editor.bat</b>, non con un doppio clic su editor.html.</p>'}
+}
+const BASE=["data arrivo","data partenza","nazione","località","area / campeggio","note e luoghi visitati","lat","lon"];
+const chip=(x,h)=>{const v=x[h]?String(x[h]):"",url=/^https?:/i.test(v);
+  return `<span class="ch${v?" si":""}">${v?(url?"✓ "+esc(h):esc(h)+": "+esc(v.length>24?v.slice(0,24)+"…":v)):esc(h)}</span>`};
+function riempiManca(){
+  const v=$("manca").value;
+  $("manca").innerHTML='<option value="">Tutte le tappe</option>'+col.filter(h=>h!==A&&h!==P).map(h=>`<option value="${esc(h)}">Senza: ${esc(h)}</option>`).join("");
+  $("manca").value=col.includes(v)?v:"";
+}
+function disegna(){
+  riempiManca();
+  const q=norm($("q").value).split(/\s+/).filter(Boolean);
+  const lista=dati.filter(x=>{const h=norm(Object.values(x).join(" ")+" "+dIt(x[A]));return q.every(w=>h.includes(w))&&(!$("manca").value||!x[$("manca").value])}).sort((a,b)=>perData(b,a));
+  $("out").innerHTML=lista.map(x=>{const i=dati.indexOf(x);
+    return `<div class="r"><div class="d">${dIt(x[A])}${x[P]&&x[P]!==x[A]?" – "+dIt(x[P]):""}</div><div class="l">${esc(x[L]||"")}</div>`+
+    `${x[AR]?`<span class="t">${esc(x[AR])}</span>`:""}${x[N]?`<p class="n">${esc(x[N])}</p>`:""}<div>${col.filter(h=>!BASE.includes(h.toLowerCase())).map(h=>chip(x,h)).join("")}</div>`+
+    `<div class="act"><button data-a="m" data-i="${i}">Modifica</button><button data-a="d" data-i="${i}">Duplica</button><button data-a="e" data-i="${i}">Elimina</button></div></div>`}).join("")||'<p class="empty">Nessuna tappa trovata.</p>';
+  $("stato").textContent=(lista.length!==dati.length?lista.length+" di ":"")+dati.length+" tappe"+(sporco?" · Modifiche non ancora salvate":"");
+  $("stato").className=sporco?"sp":"";
+  $("ver").textContent=ver.excel?"Excel modificato il "+ver.excel+" · data.js generato il "+ver.data_js:"";
+}
+function apri(x,titolo){corr=x;$("dt").textContent=titolo;$("err").textContent="";campi(x);$("dlg").showModal()}
+function campi(x){
+  const sug=h=>{const v=[...new Set(dati.map(r=>r[h]).filter(Boolean))].sort((a,b)=>String(a).localeCompare(String(b),"it"));return v.length&&v.length<=60?v:[]};
+  $("campi").innerHTML=col.map((h,i)=>{const v=h===N||h===A||h===P?[]:sug(h);
+    return `<div class="fld"><div class="fh"><label for="f${i}">${esc(h)}</label><span><button data-i="${i}" data-s="-1" aria-label="Sposta su"${i?"":" disabled"}>▲</button><button data-i="${i}" data-s="1" aria-label="Sposta giù"${i<col.length-1?"":" disabled"}>▼</button></span></div>`+
+    (h===N?`<textarea id="f${i}" rows="3"></textarea>`:`<input id="f${i}" type="${h===A||h===P?"date":"text"}"${v.length?` list="l${i}"`:""}>`)+
+    (v.length?`<datalist id="l${i}">${v.map(o=>`<option value="${esc(o)}">`).join("")}</datalist>`:"")+`</div>`}).join("");
+  col.forEach((h,i)=>{const v=x[h];$("f"+i).value=v==null?"":v;$("f"+i).classList.toggle("pieno",!!$("f"+i).value)});
+}
+$("campi").onclick=e=>{const b=e.target.closest("button");if(!b||b.disabled)return;
+  const o={};col.forEach((h,i)=>o[h]=$("f"+i).value);
+  const i=+b.dataset.i,j=i+ +b.dataset.s;[col[i],col[j]]=[col[j],col[i]];sporco=true;campi(o);$("f"+j).focus()};
+$("out").onclick=e=>{
+  const b=e.target.closest("button");if(!b)return;const x=dati[+b.dataset.i];
+  if(b.dataset.a==="m")apri(x,"Modifica tappa");
+  else if(b.dataset.a==="d")apri({...x},"Nuova tappa (copia di "+x[L]+")");
+  else if(confirm("Eliminare la tappa «"+x[L]+"» del "+dIt(x[A])+"?")){dati.splice(+b.dataset.i,1);sporco=true;disegna()}
+};
+$("nuova").onclick=()=>apri({[A]:new Date().toISOString().slice(0,10),Nazione:"Italia"},"Nuova tappa");
+$("no").onclick=()=>$("dlg").close();
+$("ok").onclick=()=>{
+  const o={};col.forEach((h,i)=>o[h]=$("f"+i).value.trim());
+  if(!o[A]||!o[L]){$("err").textContent="Servono almeno la data di arrivo e la località.";return}
+  if(!o[P])o[P]=o[A];
+  if(o[P]<o[A]){$("err").textContent="La data di partenza è prima di quella di arrivo.";return}
+  if(col.includes("Nazione")&&!o.Nazione)o.Nazione="Italia";
+  const i=dati.indexOf(corr);if(i>=0)dati[i]=o;else dati.push(o);
+  sporco=true;$("dlg").close();disegna();
+};
+$("col").onclick=()=>{
+  const n=(prompt("Nome della nuova colonna (es. Regione, Provincia)")||"").trim();if(!n)return;
+  if(col.some(c=>c.toLowerCase()===n.toLowerCase())){alert("Esiste già una colonna con questo nome.");return}
+  col.push(n);dati.forEach(x=>x[n]="");sporco=true;disegna();
+  alert("Colonna «"+n+"» aggiunta. La trovi nella finestra di modifica di ogni tappa. Ora spostala dove preferisci, poi premi Salva per scriverla nell'Excel.");ordina();
+};
+$("sv").onclick=async()=>{
+  $("sv").disabled=true;
+  try{dati.sort(perData);
+    const r=await fetch("/api/salva",{method:"POST",headers:{"Content-Type":"application/json","X-Editor":"1"},body:JSON.stringify({colonne:col,righe:dati})});
+    const j=await r.json();if(!r.ok)throw new Error(j.errore);
+    ver=j;sporco=false;alert("Salvato: Excel e data.js aggiornati.\nOra carica data.js su GitHub.");
+  }catch(e){alert("Salvataggio non riuscito: "+e.message)}
+  $("sv").disabled=false;disegna();
+};
+function ordina(){
+  $("lista").innerHTML=col.map((h,i)=>`<div class="o"><span>${esc(h)}</span>${FISSE.includes(h.toLowerCase())?"":`<button data-i="${i}" data-a="r">Rinomina</button><button data-i="${i}" data-a="x">Elimina</button>`}<button data-i="${i}" data-s="-1" aria-label="Su"${i?"":" disabled"}>▲</button><button data-i="${i}" data-s="1" aria-label="Giù"${i<col.length-1?"":" disabled"}>▼</button></div>`).join("");
+  if(!$("dlo").open)$("dlo").showModal();
+}
+$("ord").onclick=ordina;
+$("lista").onclick=e=>{
+  const b=e.target.closest("button");if(!b||b.disabled)return;const i=+b.dataset.i,a=b.dataset.a,h=col[i];
+  if(a==="r"){
+    const n=(prompt("Nuovo nome per la colonna «"+h+"»",h)||"").trim();if(!n||n===h)return;
+    if(col.some(c=>c.toLowerCase()===n.toLowerCase())||FISSE.includes(n.toLowerCase())){alert("Questo nome è già usato o è riservato. Scegline un altro.");return}
+    col[i]=n;dati.forEach(x=>{x[n]=x[h];delete x[h]});
+  }else if(a==="x"){
+    if(!confirm("Eliminare la colonna «"+h+"» con tutti i suoi dati?\nDiventa definitivo solo quando premi Salva (l'Excel di prima resta nella cartella backup). Per annullare, ricarica la pagina senza salvare."))return;
+    col.splice(i,1);dati.forEach(x=>delete x[h]);
+  }else{const j=i+ +b.dataset.s;[col[i],col[j]]=[col[j],col[i]]}
+  sporco=true;ordina()};
+$("okord").onclick=()=>{$("dlo").close();disegna()};
+$("q").addEventListener("input",disegna);
+$("manca").addEventListener("input",disegna);
+$("campi").addEventListener("input",e=>e.target.classList.toggle("pieno",!!e.target.value));
+window.onbeforeunload=e=>{if(sporco){e.preventDefault();return ""}};
+carica();
+</script>
+</body>
+</html>

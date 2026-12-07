@@ -40,7 +40,14 @@ h2{font:700 1.25rem Georgia,serif;color:var(--pet);margin:26px 0 8px;text-transf
 .l{font-weight:700;font-size:1.05rem}
 .t{display:inline-block;background:#e3edf0;color:var(--pet);border-radius:99px;padding:1px 10px;font-size:.82rem;margin:2px 4px 2px 0}
 .n{margin:2px 0 0}
-a{color:var(--pet)}a.t{text-decoration:none}
+a{color:var(--pet)}
+.lk{color:#0b5d8a;font-weight:600;text-decoration:underline;text-decoration-color:var(--sun);text-decoration-thickness:2px;text-underline-offset:3px}
+.lk::after{content:"\2197";font-size:.75em;margin-left:2px}
+.lk:hover{background:#fff4d6}
+a.t.lk{background:#fff4d6;border:1px solid var(--sun);color:#7a5200;text-decoration:none}
+a.b.lk{display:inline-block;border:1px solid #0b5d8a;border-radius:6px;padding:0 9px;margin:4px 6px 0 0;text-decoration:none;background:#eaf3f8}
+a.b.lk:hover{background:#d3e7f2}
+.leg{color:var(--mute);font-size:.85rem;margin:4px 0 0}
 .v{margin:2px 0 0;color:var(--mute);font-size:.9rem}
 #cnt,.empty{color:var(--mute);margin:14px 0 0}
 @media(max-width:560px){.bar .w{grid-template-columns:1fr 1fr}}
@@ -68,7 +75,7 @@ a{color:var(--pet)}a.t{text-decoration:none}
 <button data-v="aree" aria-pressed="false">Aree e campeggi</button>
 </div>
 </div></div>
-<main class="w"><div id="cnt"></div><div id="out"></div></main><footer class="w d" id="agg" style="padding:0 16px 24px"></footer>
+<main class="w"><div id="cnt"></div><p class="leg">Le voci con <span class="lk">sottolineatura gialla</span> hanno un link (mappa, foto...).</p><div id="out"></div></main><footer class="w d" id="agg" style="padding:0 16px 24px"></footer>
 <script src="data.js"></script>
 <script>
 const $=id=>document.getElementById(id);
@@ -100,12 +107,12 @@ function filtra(){
   const q=norm($("q").value).split(/\s+/).filter(Boolean),n=$("naz").value,a=$("anno").value,t=$("tipo").value,xf=[...document.querySelectorAll("select[data-x]")];
   return VIAGGI.filter(x=>q.every(w=>x.h.includes(w))&&(!n||x.nazione===n)&&(!a||x.arrivo.startsWith(a)||x.partenza.startsWith(a))&&(!t||x.tipo===t)&&xf.every(s=>!s.value||(x.extra||{})[s.dataset.x]===s.value));
 }
-const A=(u,t,c="")=>u?`<a${c?` class="${c}"`:""} href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t);
+const A=(u,t,c="")=>u?`<a class="lk${c?" "+c:""}" href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t);
 function det(x){
-  return Object.values(x.extra||{}).map(v=>`<span class="t">${esc(v)}</span>`).join("")+(x.area?`<span class="t">${A(x.mappa_area,x.area,"t")}</span>`:"")+(x.tipo?`<span class="t">${esc(x.tipo)}</span>`:"")+
+  return Object.values(x.extra||{}).map(v=>`<span class="t">${esc(v)}</span>`).join("")+(x.area?(x.mappa_area?A(x.mappa_area,x.area,"t"):`<span class="t">${esc(x.area)}</span>`):"")+(x.tipo?`<span class="t">${esc(x.tipo)}</span>`:"")+
   (x.note?`<p class="n">${esc(x.note)}${x.mappa_luogo?" ("+A(x.mappa_luogo,"mappa")+")":""}</p>`:(x.mappa_luogo?`<p class="n">${A(x.mappa_luogo,"Mappa del luogo")}</p>`:""))+
   (x.ristorante?`<p class="n">Ristorante: ${A(x.mappa_rist,x.ristorante)}</p>`:"")+
-  ([x.album&&A(x.album,"Foto e video"),x.link&&A(x.link,"Altro link")].filter(Boolean).join(" · "));
+  ([x.album&&A(x.album,"Foto e video","b"),x.link&&A(x.link,"Altro link","b")].filter(Boolean).join(""));
 }
 function riga(x){
   const nn=notti(x);
