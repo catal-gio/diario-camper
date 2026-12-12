@@ -116,7 +116,7 @@ function det(x){
 }
 function riga(x){
   const nn=notti(x);
-  return `<div class="r${x.nazione!=="Italia"?" fr":""}"><div class="d">${range(x)}${nn>0?` · ${nn} nott${nn>1?"i":"e"}`:""}${x.nazione!=="Italia"?" · "+esc(x.nazione):""}</div>`+
+  return `<div class="r${x.nazione!=="Italia"?" fr":""}"><div class="d">${range(x)}${nn>0?` · ${nn} nott${nn>1?"i":"e"}`:""}${x.nazione?" · "+esc(x.nazione):""}</div>`+
   `<div class="l">${A(x.mappa_loc,x.localita)}</div>`+det(x)+`</div>`;
 }
 function gruppi(items,key){const m=new Map();items.forEach(x=>{const k=key(x);if(!m.has(k))m.set(k,[]);m.get(k).push(x)});return m}
