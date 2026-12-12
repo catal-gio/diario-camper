@@ -996,19 +996,20 @@ const VIAGGI = [
   "localita": "Formazza",
   "area": "Area camper Punta Sabbioni",
   "note": "Lago Morasco e Cascate del Toce",
-  "ristorante": "",
-  "mappa_loc": "",
-  "mappa_area": "",
-  "mappa_rist": "",
-  "mappa_luogo": "",
-  "album": "",
+  "ristorante": "Rifugio ristorante Bin Se",
+  "mappa_loc": "https://maps.app.goo.gl/LigDex8kyUm4adkB9",
+  "mappa_area": "https://maps.app.goo.gl/SHEac689jmE6sfB1A",
+  "mappa_rist": "https://maps.app.goo.gl/nFwk9y1k4JAp2NaF8",
+  "mappa_luogo": "https://maps.app.goo.gl/8nDzWbvoJ8pqTD2D8",
+  "album": "https://maps.app.goo.gl/8nDzWbvoJ8pqTD2D8",
   "link": "",
   "lat": null,
   "lon": null,
   "tipo": "area camper",
   "extra": {
    "Regione": "Piemonte",
-   "Provincia": "Verbano-Cusio-Ossola"
+   "Provincia": "Verbano-Cusio-Ossola",
+   "Notizie utili": "Lago di Morasco e cascate"
   }
  },
  {
@@ -1259,14 +1260,14 @@ const VIAGGI = [
   "nazione": "Italia",
   "localita": "Fraisse Usseaux",
   "area": "Area camper Magic Forest",
-  "note": "",
+  "note": "Lago di laux",
   "ristorante": "",
-  "mappa_loc": "",
-  "mappa_area": "",
+  "mappa_loc": "https://maps.app.goo.gl/RguSKLpRX5sCnboL7",
+  "mappa_area": "https://maps.app.goo.gl/gHhxasAP8kyDBg9m7",
   "mappa_rist": "",
   "mappa_luogo": "",
-  "album": "",
-  "link": "",
+  "album": "https://maps.app.goo.gl/nFwk9y1k4JAp2NaF8",
+  "link": "https://maps.app.goo.gl/GAghcfLZ4s6CMmqH9",
   "lat": null,
   "lon": null,
   "tipo": "area camper",
@@ -1282,12 +1283,12 @@ const VIAGGI = [
   "localita": "Ormea",
   "area": "Area camper Pollicino",
   "note": "",
-  "ristorante": "",
-  "mappa_loc": "",
-  "mappa_area": "",
-  "mappa_rist": "",
+  "ristorante": "Ristorante albergo Italia",
+  "mappa_loc": "https://maps.app.goo.gl/TFuRFgz9HPfftiEJA",
+  "mappa_area": "https://maps.app.goo.gl/VwPmU1o4AbB9GfgP9",
+  "mappa_rist": "https://maps.app.goo.gl/Qi8r68Qeo83sfRJ6A",
   "mappa_luogo": "",
-  "album": "",
+  "album": "https://maps.app.goo.gl/Qi8r68Qeo83sfRJ6A",
   "link": "",
   "lat": null,
   "lon": null,
@@ -1919,12 +1920,12 @@ const VIAGGI = [
   "nazione": "Italia",
   "localita": "Montichiari",
   "area": "",
-  "note": "Salone Turismo Natura",
+  "note": "Fiera Turismo Natura - Camper - attrezzatura",
   "ristorante": "",
-  "mappa_loc": "",
+  "mappa_loc": "https://maps.app.goo.gl/JaAnynKu8Vtih9b58",
   "mappa_area": "",
   "mappa_rist": "",
-  "mappa_luogo": "",
+  "mappa_luogo": "https://maps.app.goo.gl/97xrWXciAVMwPJQx9",
   "album": "",
   "link": "",
   "lat": null,
@@ -1941,20 +1942,21 @@ const VIAGGI = [
   "nazione": "Italia",
   "localita": "Sirmione",
   "area": "Garda Agricamping",
-  "note": "",
+  "note": "Borgo antico e centro storico",
   "ristorante": "",
-  "mappa_loc": "",
-  "mappa_area": "",
+  "mappa_loc": "https://maps.app.goo.gl/2aSf3FWC1FiSKNdF9",
+  "mappa_area": "https://maps.app.goo.gl/basHnqnakZWvtUqg6",
   "mappa_rist": "",
-  "mappa_luogo": "",
-  "album": "",
+  "mappa_luogo": "https://maps.app.goo.gl/aZE443A6CorD7wzt6",
+  "album": "https://photos.app.goo.gl/nFJC7MXe4MRSKZL29",
   "link": "",
   "lat": null,
   "lon": null,
   "tipo": "campeggio",
   "extra": {
    "Regione": "Lombardia",
-   "Provincia": "Brescia"
+   "Provincia": "Brescia",
+   "Notizie utili": "c'è una sosta camper più vicina al centro - gratuita senza servizi"
   }
  },
  {
@@ -1976,7 +1978,8 @@ const VIAGGI = [
   "tipo": "area camper",
   "extra": {
    "Regione": "Veneto",
-   "Provincia": "Verona"
+   "Provincia": "Verona",
+   "Notizie utili": "Sosta camper ben strutturata"
   }
  },
  {
@@ -1991,8 +1994,8 @@ const VIAGGI = [
   "mappa_area": "",
   "mappa_rist": "",
   "mappa_luogo": "https://maps.app.goo.gl/xQLnLXnL8nV6AFyr5",
-  "album": "https://photos.app.goo.gl/ZSeoQBQ1U71LoFz88",
-  "link": "Parcheggio: https://maps.app.goo.gl/zxuEc7waA3trFbQh9",
+  "album": "",
+  "link": "https://maps.app.goo.gl/zxuEc7waA3trFbQh9",
   "lat": null,
   "lon": null,
   "tipo": "",
@@ -2029,7 +2032,7 @@ const VIAGGI = [
   "partenza": "2026-11-16",
   "nazione": "Italia",
   "localita": "Asti località Valmanera",
-  "area": "Agripassione",
+  "area": "Agripassione - Agricampeggio Agriturismo sosta camper",
   "note": "",
   "ristorante": "",
   "mappa_loc": "",
@@ -2037,13 +2040,14 @@ const VIAGGI = [
   "mappa_rist": "",
   "mappa_luogo": "",
   "album": "",
-  "link": "",
+  "link": "http://www.agripassione.it/",
   "lat": null,
   "lon": null,
-  "tipo": "agriturismo",
+  "tipo": "campeggio",
   "extra": {
    "Regione": "Piemonte",
-   "Provincia": "Asti"
+   "Provincia": "Asti",
+   "Notizie utili": "Negozio con articoli dell'agriturismo in vendita"
   }
  },
  {
@@ -2074,9 +2078,9 @@ const VIAGGI = [
   "nazione": "Italia",
   "localita": "Altavilla",
   "area": "",
-  "note": "Pranzo da Mister Barbera",
+  "note": "Pranzo da Ristorante Mister Barbera",
   "ristorante": "Trattoria Mister Barbera di Altavilla",
-  "mappa_loc": "",
+  "mappa_loc": "https://maps.app.goo.gl/JBByRrgCazLVapYJ9",
   "mappa_area": "",
   "mappa_rist": "https://maps.app.goo.gl/R1KQ17GdnT9mnACB9",
   "mappa_luogo": "",
@@ -2114,4 +2118,4 @@ const VIAGGI = [
   }
  }
 ];
-const AGGIORNATO = "07/12/2026 23:09";
+const AGGIORNATO = "12/12/2026 16:13";
