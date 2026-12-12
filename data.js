@@ -975,7 +975,7 @@ const VIAGGI = [
   "area": "Area camper Pollicino",
   "note": "",
   "ristorante": "",
-  "mappa_loc": "",
+  "mappa_loc": "https://maps.app.goo.gl/TFuRFgz9HPfftiEJA",
   "mappa_area": "",
   "mappa_rist": "",
   "mappa_luogo": "",
@@ -1288,7 +1288,7 @@ const VIAGGI = [
   "mappa_area": "https://maps.app.goo.gl/VwPmU1o4AbB9GfgP9",
   "mappa_rist": "https://maps.app.goo.gl/Qi8r68Qeo83sfRJ6A",
   "mappa_luogo": "",
-  "album": "https://maps.app.goo.gl/Qi8r68Qeo83sfRJ6A",
+  "album": "https://photos.app.goo.gl/cW216ZrQnnT4gt1q6",
   "link": "",
   "lat": null,
   "lon": null,
@@ -2118,4 +2118,4 @@ const VIAGGI = [
   }
  }
 ];
-const AGGIORNATO = "12/12/2026 16:13";
+const AGGIORNATO = "12/12/2026 16:27";
