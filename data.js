@@ -862,12 +862,12 @@ const VIAGGI = [
   "partenza": "2026-05-03",
   "nazione": "Italia",
   "localita": "Castell'Alfero",
-  "area": "Val di Treu",
-  "note": "Pranzo al Nuovo Ciot Madonna della neve",
-  "ristorante": "",
-  "mappa_loc": "",
-  "mappa_area": "",
-  "mappa_rist": "",
+  "area": "Val di Treu area sosta -associazione",
+  "note": "Pranzo al Nuovo Cicot Finco Madonna della neve",
+  "ristorante": "Nuovo Cicot ristorante",
+  "mappa_loc": "https://maps.app.goo.gl/WDmc832YXEPu7w9Z9",
+  "mappa_area": "https://maps.app.goo.gl/dS33odekuTkTxjsV9",
+  "mappa_rist": "https://maps.app.goo.gl/SZ6hdd7FxFQicUvX7",
   "mappa_luogo": "",
   "album": "",
   "link": "",
@@ -1392,14 +1392,14 @@ const VIAGGI = [
   "nazione": "Italia",
   "localita": "Valle Crosia",
   "area": "Camping Valle Crosia",
-  "note": "",
+  "note": "Via G. Marconi, 149, 18033 Vallecrosia IM",
   "ristorante": "",
-  "mappa_loc": "",
-  "mappa_area": "",
+  "mappa_loc": "https://maps.app.goo.gl/5hMZEan7d18buCwp6",
+  "mappa_area": "https://maps.app.goo.gl/9CBWfh7N6Ksj2gcN8",
   "mappa_rist": "",
   "mappa_luogo": "",
   "album": "",
-  "link": "",
+  "link": "http://www.campingvallecrosia.com/",
   "lat": null,
   "lon": null,
   "tipo": "campeggio",
@@ -2118,4 +2118,4 @@ const VIAGGI = [
   }
  }
 ];
-const AGGIORNATO = "12/12/2026 16:27";
+const AGGIORNATO = "16/12/2026 00:14";
