@@ -48,6 +48,16 @@ a.t.lk{background:#fff4d6;border:1px solid var(--sun);color:#7a5200;text-decorat
 a.b.lk{display:inline-block;border:1px solid #0b5d8a;border-radius:6px;padding:0 9px;margin:4px 6px 0 0;text-decoration:none;background:#eaf3f8}
 a.b.lk:hover{background:#d3e7f2}
 .leg{color:var(--mute);font-size:.85rem;margin:4px 0 0}
+[hidden]{display:none!important}
+.paese{color:var(--pet);font-weight:700}
+.agg{margin:8px 0 0;font-size:.82rem;opacity:.85}
+.dr{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:.9rem;color:var(--mute)}
+.dr input[type=date]{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink)}
+.dr button,.cb button{font:inherit;padding:6px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
+.cb{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:8px;font-size:.88rem;color:var(--mute)}.cb label{cursor:pointer}.cb button{padding:2px 12px;font-size:.85rem}
+.r.sel{box-shadow:0 0 0 2px var(--sun)}
+.solo-st{display:none}
+@media print{header,.bar,.leg,#cnt,.cb,#nav-camper{display:none!important}.solo-st{display:block!important;margin:0 0 10px;font:700 1.4rem Georgia,serif}body{background:#fff}.r{break-inside:avoid;border-color:#999;box-shadow:none!important}body.psel .r:not(.sel),body.psel h2{display:none}}
 .v{margin:2px 0 0;color:var(--mute);font-size:.9rem}
 #cnt,.empty{color:var(--mute);margin:14px 0 0}
 @media(max-width:560px){.bar .w{grid-template-columns:1fr 1fr}}
@@ -60,6 +70,7 @@ a.b.lk:hover{background:#d3e7f2}
 <p>Tappe, soste e ricordi dei nostri viaggi</p>
 </div></div>
 <div class="stats" id="stats"></div>
+<p class="agg" id="agg"></p>
 </div></header>
 <div class="bar"><div class="w">
 <input id="q" type="search" placeholder="Cerca località, area, campeggio, luogo, mese (es. «agosto 2026»)" aria-label="Cerca">
@@ -74,8 +85,11 @@ a.b.lk:hover{background:#d3e7f2}
 <button data-v="loc" aria-pressed="false">Località A-Z</button>
 <button data-v="aree" aria-pressed="false">Aree e campeggi</button>
 </div>
+<div class="dr"><label>Dal <input type="date" id="dal"></label><label>Al <input type="date" id="al"></label>
+<button id="ord">Ordine: dal più vecchio</button><button id="stp">Stampa l'elenco</button></div>
+<div class="dr" id="selbar" hidden><span id="nsel"></span><button id="psel">Stampa le selezionate</button><button id="dsel">Deseleziona</button></div>
 </div></div>
-<main class="w"><div id="cnt"></div><p class="leg">Le voci con <span class="lk">sottolineatura gialla</span> hanno un link (mappa, foto...).</p><div id="out"></div></main><footer class="w d" id="agg" style="padding:0 16px 24px"></footer>
+<main class="w"><h1 class="solo-st">Diario di bordo del camper</h1><div id="cnt"></div><p class="leg">Le voci con <span class="lk">sottolineatura gialla</span> hanno un link (mappa, foto...).</p><div id="out"></div></main>
 <script src="data.js"></script>
 <script>
 const $=id=>document.getElementById(id);
@@ -87,7 +101,7 @@ const mese=iso=>dt(iso).toLocaleDateString("it-IT",{month:"long",year:"numeric"}
 const range=x=>x.arrivo===x.partenza?fmt(x.arrivo):fmt(x.arrivo)+" – "+fmt(x.partenza);
 const notti=x=>Math.round((dt(x.partenza)-dt(x.arrivo))/864e5);
 VIAGGI.forEach(x=>{x.h=norm([x.localita,x.area,x.ristorante,x.note,Object.values(x.extra||{}).join(' '),x.nazione,x.tipo,mese(x.arrivo),mese(x.partenza)].join(" "))});
-let vista="cron";
+let vista="cron",desc=false;const sel=new Set();
 
 function fill(){
   const nz=[...new Set(VIAGGI.map(x=>x.nazione))].sort();
@@ -104,8 +118,8 @@ function fill(){
   $("stats").innerHTML=`<span><b>${VIAGGI.length}</b>tappe</span><span><b>${loc.size}</b>località</span><span><b>${aree.size}</b>aree e campeggi</span><span><b>${nz.length}</b>nazioni</span>`;
 }
 function filtra(){
-  const q=norm($("q").value).split(/\s+/).filter(Boolean),n=$("naz").value,a=$("anno").value,t=$("tipo").value,xf=[...document.querySelectorAll("select[data-x]")];
-  return VIAGGI.filter(x=>q.every(w=>x.h.includes(w))&&(!n||x.nazione===n)&&(!a||x.arrivo.startsWith(a)||x.partenza.startsWith(a))&&(!t||x.tipo===t)&&xf.every(s=>!s.value||(x.extra||{})[s.dataset.x]===s.value));
+  const q=norm($("q").value).split(/\s+/).filter(Boolean),n=$("naz").value,a=$("anno").value,t=$("tipo").value,dal=$("dal").value,al=$("al").value,xf=[...document.querySelectorAll("select[data-x]")];
+  return VIAGGI.filter(x=>q.every(w=>x.h.includes(w))&&(!n||x.nazione===n)&&(!a||x.arrivo.startsWith(a)||x.partenza.startsWith(a))&&(!t||x.tipo===t)&&(!dal||x.partenza>=dal)&&(!al||x.arrivo<=al)&&xf.every(s=>!s.value||(x.extra||{})[s.dataset.x]===s.value));
 }
 const A=(u,t,c="")=>u?`<a class="lk${c?" "+c:""}" href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t);
 function det(x){
@@ -115,13 +129,13 @@ function det(x){
   ([x.album&&A(x.album,"Foto e video","b"),x.link&&A(x.link,"Altro link","b")].filter(Boolean).join(""));
 }
 function riga(x){
-  const nn=notti(x);
-  return `<div class="r${x.nazione!=="Italia"?" fr":""}"><div class="d">${range(x)}${nn>0?` · ${nn} nott${nn>1?"i":"e"}`:""}${x.nazione?" · "+esc(x.nazione):""}</div>`+
-  `<div class="l">${A(x.mappa_loc,x.localita)}</div>`+det(x)+`</div>`;
+  const nn=notti(x),i=VIAGGI.indexOf(x);
+  return `<div class="r${x.nazione!=="Italia"?" fr":""}${sel.has(i)?" sel":""}" data-i="${i}"><div class="d">${range(x)}${nn>0?` · ${nn} nott${nn>1?"i":"e"}`:""}${x.nazione?` · <b class="paese">${esc(x.nazione)}</b>`:""}</div>`+
+  `<div class="l">${A(x.mappa_loc,x.localita)}</div>`+det(x)+`<div class="cb"><label><input type="checkbox" data-s="${i}"${sel.has(i)?" checked":""}> Seleziona</label><button data-p="${i}">Stampa questa tappa</button></div></div>`;
 }
 function gruppi(items,key){const m=new Map();items.forEach(x=>{const k=key(x);if(!m.has(k))m.set(k,[]);m.get(k).push(x)});return m}
 function disegna(){
-  const r=filtra();let h="";
+  const r=filtra().sort((a,b)=>(desc?-1:1)*a.arrivo.localeCompare(b.arrivo));let h="";
   $("cnt").textContent=r.length+(r.length===1?" tappa trovata":" tappe trovate");
   if(!r.length)h='<p class="empty">Nessun risultato. Prova con meno parole o togli un filtro.</p>';
   else if(vista==="cron"){
@@ -140,11 +154,20 @@ function disegna(){
 }
 document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{
   vista=b.dataset.v;document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-pressed",x===b));disegna()});
-["q","naz","anno","tipo"].forEach(i=>$(i).addEventListener("input",disegna));
+["q","naz","anno","tipo","dal","al"].forEach(i=>$(i).addEventListener("input",disegna));
+$("ord").onclick=()=>{desc=!desc;$("ord").textContent=desc?"Ordine: dal più recente":"Ordine: dal più vecchio";disegna()};
+function aggSel(){$("selbar").hidden=!sel.size;$("nsel").textContent=sel.size+(sel.size===1?" tappa selezionata":" tappe selezionate")}
+function applicaSel(ids){document.querySelectorAll(".r[data-i]").forEach(c=>c.classList.toggle("sel",ids.has(+c.dataset.i)))}
+function stampa(ids){applicaSel(ids);document.body.classList.add("psel");window.print()}
+window.addEventListener("afterprint",()=>{document.body.classList.remove("psel");applicaSel(sel)});
+$("out").addEventListener("change",e=>{const c=e.target.closest("[data-s]");if(!c)return;const i=+c.dataset.s;c.checked?sel.add(i):sel.delete(i);c.closest(".r").classList.toggle("sel",c.checked);aggSel()});
+$("out").addEventListener("click",e=>{const b=e.target.closest("[data-p]");if(b)stampa(new Set([+b.dataset.p]))});
+$("psel").onclick=()=>stampa(sel);
+$("dsel").onclick=()=>{sel.clear();document.querySelectorAll("[data-s]").forEach(c=>c.checked=false);applicaSel(sel);aggSel()};
+$("stp").onclick=()=>{document.body.classList.remove("psel");window.print()};
 fill();disegna();$("agg").textContent="Ultimo aggiornamento dei dati: "+(typeof AGGIORNATO!=="undefined"?AGGIORNATO:"non disponibile");
+const hm=location.hash.match(/^#cerca=(.+)$/);if(hm){$("q").value=decodeURIComponent(hm[1]);disegna()}
 </script>
-
 <script src="https://catal-gio.github.io/diario-camper/nav.js" defer></script>
-
 </body>
 </html>
