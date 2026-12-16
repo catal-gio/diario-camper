@@ -15,7 +15,7 @@
     var voci = SITI.map(function (s) {
       var corrente = qui.indexOf(s.url) === 0;
       return corrente ? '<span class="qui" aria-current="page">' + s.nome + ' <small>(sei qui)</small></span>'
-                      : '<a href="' + s.url + '">' + s.nome + '</a>';
+                      : '<a href="' + s.url + '" target="_blank" rel="noopener">' + s.nome + '</a>';
     }).join("");
     var host = document.createElement("div");
     host.id = "nav-camper";
